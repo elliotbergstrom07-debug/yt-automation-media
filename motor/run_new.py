@@ -7,7 +7,7 @@ import engine, qmday, chanstyle, produce, dacli2
 import importlib as _il
 # 23 nov: tli1123 (Denver i dag) – för 23 nov-manuset laddas bara den (inga 1850-platser), annars båda
 _tli = ('tli1123',) if '2026-11-23' in os.path.basename(sys.argv[2]) else ('tli1850', 'tli1123')
-for _n in (('dac20', 'dac21', 'dac25') if os.environ['CHAN'] == 'dac' else _tli):   # 20 nov: dagens platsmoduler
+for _n in (('dac20', 'dac21', 'dac25', 'dac26') if os.environ['CHAN'] == 'dac' else _tli):   # 20 nov: dagens platsmoduler
     try:
         _m = _il.import_module(_n)
         if hasattr(_m, 'enable'): _m.enable()
