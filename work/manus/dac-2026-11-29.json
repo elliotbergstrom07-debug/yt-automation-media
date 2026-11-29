@@ -1,0 +1,2425 @@
+{
+ "channel": "Day After Court",
+ "title": "Your Life at Every Level of Getting Your Car Repossessed",
+ "standard": "DAC_STANDARD",
+ "format": "FORMAT_BLUEPRINT – DAC (Your Life at Every Level of …, nivåkort, siffror på föremål) + DUI-mallen (vanlig händelse i tidsordning)",
+ "style": "qm",
+ "look": "dac_semireal",
+ "voice": "am_michael",
+ "speed": 0.97,
+ "lang": "en-us",
+ "music": "calm",
+ "music_level": 0.06,
+ "beats": [
+  {
+   "t": "0:00",
+   "typ": "hot",
+   "text": "03:12 – bärgaren lyfter bilen ur plats 14, 61 dagar efter"
+  },
+  {
+   "t": "0:05",
+   "typ": "hot",
+   "text": "nyckeln öppnar ingenting"
+  },
+  {
+   "t": "0:11",
+   "typ": "hot",
+   "text": "bilen är borta runt hörnet"
+  },
+  {
+   "t": "0:16",
+   "typ": "människor",
+   "text": "Marisol: Spot fourteen's empty"
+  },
+  {
+   "t": "0:21",
+   "typ": "hot",
+   "text": "löftet: varje nivå, Kalifornien"
+  },
+  {
+   "t": "0:27",
+   "typ": "gåta",
+   "text": "gåtan: varför är poststämpeln värd $6 050?"
+  },
+  {
+   "t": "0:33",
+   "typ": "hot",
+   "text": "jobbväskan och bilbarnstolen är i bagaget"
+  },
+  {
+   "t": "0:41",
+   "typ": "gåta",
+   "text": "kalendern: en nolla i hörnet"
+  },
+  {
+   "t": "0:51",
+   "typ": "vändning",
+   "text": "regel: direkt vid default"
+  },
+  {
+   "t": "1:01",
+   "typ": "hot",
+   "text": "nivåkort 1"
+  },
+  {
+   "t": "1:03",
+   "typ": "hot",
+   "text": "ingen domstol, ingen varning"
+  },
+  {
+   "t": "1:14",
+   "typ": "hot",
+   "text": "när som helst, på din mark"
+  },
+  {
+   "t": "1:25",
+   "typ": "vändning",
+   "text": "polisen: inte stulen – hämtad"
+  },
+  {
+   "t": "1:36",
+   "typ": "hot",
+   "text": "nivåkort 2"
+  },
+  {
+   "t": "1:39",
+   "typ": "vändning",
+   "text": "gränsen: breach of the peace"
+  },
+  {
+   "t": "1:48",
+   "typ": "vändning",
+   "text": "ingen kraft användes – öppen parkering"
+  },
+  {
+   "t": "1:58",
+   "typ": "hot",
+   "text": "spåren i asfalten"
+  },
+  {
+   "t": "2:09",
+   "typ": "hot",
+   "text": "timmarna sänktes 38 → 22"
+  },
+  {
+   "t": "2:20",
+   "typ": "hot",
+   "text": "$486 i månaden, två missade"
+  },
+  {
+   "t": "2:32",
+   "typ": "hot",
+   "text": "bussen tar 1 h 14 min, klient kl 8"
+  },
+  {
+   "t": "2:42",
+   "typ": "gåta",
+   "text": "väskan i en okänd tomt"
+  },
+  {
+   "t": "2:52",
+   "typ": "hot",
+   "text": "nivåkort 3"
+  },
+  {
+   "t": "2:54",
+   "typ": "gåta",
+   "text": "listan från bärgningsfirman"
+  },
+  {
+   "t": "3:04",
+   "typ": "vändning",
+   "text": "regel: inventering inom 48 h"
+  },
+  {
+   "t": "3:15",
+   "typ": "vändning",
+   "text": "72/96 h vid helg"
+  },
+  {
+   "t": "3:23",
+   "typ": "hot",
+   "text": "listan: väska, manschett, bilbarnstol, $7"
+  },
+  {
+   "t": "3:32",
+   "typ": "hot",
+   "text": "avgiftslistan"
+  },
+  {
+   "t": "3:44",
+   "typ": "vändning",
+   "text": "måste redovisas"
+  },
+  {
+   "t": "3:52",
+   "typ": "vändning",
+   "text": "notice of seizure snarast"
+  },
+  {
+   "t": "4:02",
+   "typ": "hot",
+   "text": "60 dagar, sedan slängs sakerna"
+  },
+  {
+   "t": "4:10",
+   "typ": "vändning",
+   "text": "60 dagar enligt lag"
+  },
+  {
+   "t": "4:21",
+   "typ": "hot",
+   "text": "nivåkort 4"
+  },
+  {
+   "t": "4:23",
+   "typ": "människor",
+   "text": "Marisol kör till depån"
+  },
+  {
+   "t": "4:34",
+   "typ": "hot",
+   "text": "bilen bakom staketet"
+  },
+  {
+   "t": "4:43",
+   "typ": "lösning",
+   "text": "väskan och stolen tillbaka"
+  },
+  {
+   "t": "4:53",
+   "typ": "vändning",
+   "text": "skyltar: max 60 dagars avgift"
+  },
+  {
+   "t": "5:05",
+   "typ": "vändning",
+   "text": "bara vissa delstater"
+  },
+  {
+   "t": "5:17",
+   "typ": "hot",
+   "text": "bara långivaren kan släppa bilen"
+  },
+  {
+   "t": "5:27",
+   "typ": "gåta",
+   "text": "Courtney: ett brev kommer"
+  },
+  {
+   "t": "5:37",
+   "typ": "människor",
+   "text": "Marisol igen"
+  },
+  {
+   "t": "5:46",
+   "typ": "hot",
+   "text": "nivåkort 5"
+  },
+  {
+   "t": "5:48",
+   "typ": "hot",
+   "text": "kalendern dag 21, försenad två gånger"
+  },
+  {
+   "t": "5:59",
+   "typ": "människor",
+   "text": "Okafors busskort"
+  },
+  {
+   "t": "6:07",
+   "typ": "vändning",
+   "text": "regel: 15 dagars varsel"
+  },
+  {
+   "t": "6:18",
+   "typ": "vändning",
+   "text": "20 dagar utanför Kalifornien"
+  },
+  {
+   "t": "6:24",
+   "typ": "hot",
+   "text": "hur brevet skickas"
+  },
+  {
+   "t": "6:34",
+   "typ": "gåta",
+   "text": "andra klockan: inom 60 dagar"
+  },
+  {
+   "t": "6:43",
+   "typ": "hot",
+   "text": "dag 58, inget brev"
+  },
+  {
+   "t": "6:53",
+   "typ": "hot",
+   "text": "nivåkort 6"
+  },
+  {
+   "t": "6:55",
+   "typ": "hot",
+   "text": "brevet kommer i maj"
+  },
+  {
+   "t": "7:05",
+   "typ": "vändning",
+   "text": "rätt att lösa ut: hela skulden"
+  },
+  {
+   "t": "7:16",
+   "typ": "hot",
+   "text": "lösen $11 460 – du har $312"
+  },
+  {
+   "t": "7:23",
+   "typ": "vändning",
+   "text": "villkorlig återupptagning, 15 dagar"
+  },
+  {
+   "t": "7:33",
+   "typ": "vändning",
+   "text": "en gång per 12 mån, max två"
+  },
+  {
+   "t": "7:44",
+   "typ": "hot",
+   "text": "att återuppta: $1 944 + avgifter"
+  },
+  {
+   "t": "7:53",
+   "typ": "hot",
+   "text": "deficiency + avtalsränta"
+  },
+  {
+   "t": "8:03",
+   "typ": "gåta",
+   "text": "du tittar inte på poststämpeln"
+  },
+  {
+   "t": "8:13",
+   "typ": "hot",
+   "text": "varningen om stämning"
+  },
+  {
+   "t": "8:21",
+   "typ": "hot",
+   "text": "nivåkort 7"
+  },
+  {
+   "t": "8:23",
+   "typ": "vändning",
+   "text": "+10 dagar skriftligen"
+  },
+  {
+   "t": "8:33",
+   "typ": "lösning",
+   "text": "begäran på papper från brorsonens block"
+  },
+  {
+   "t": "8:43",
+   "typ": "hot",
+   "text": "jakten på $1 944 på 25 dagar"
+  },
+  {
+   "t": "8:53",
+   "typ": "människor",
+   "text": "Marisols kaffeburk"
+  },
+  {
+   "t": "9:01",
+   "typ": "hot",
+   "text": "$1 420 räcker inte"
+  },
+  {
+   "t": "9:10",
+   "typ": "hot",
+   "text": "nivåkort 8"
+  },
+  {
+   "t": "9:12",
+   "typ": "vändning",
+   "text": "offentlig auktion: datum, tid, plats"
+  },
+  {
+   "t": "9:23",
+   "typ": "hot",
+   "text": "auktionen, lot 117"
+  },
+  {
+   "t": "9:33",
+   "typ": "hot",
+   "text": "såld för $5 900 på 40 sekunder"
+  },
+  {
+   "t": "9:43",
+   "typ": "vändning",
+   "text": "privat försäljning: bara datum"
+  },
+  {
+   "t": "9:53",
+   "typ": "vändning",
+   "text": "överskott inom 45 dagar"
+  },
+  {
+   "t": "10:05",
+   "typ": "gåta",
+   "text": "inget överskott – andra halvan"
+  },
+  {
+   "t": "10:14",
+   "typ": "hot",
+   "text": "nivåkort 9"
+  },
+  {
+   "t": "10:16",
+   "typ": "vändning",
+   "text": "deficiency förklaras"
+  },
+  {
+   "t": "10:27",
+   "typ": "hot",
+   "text": "CFPB-exemplet"
+  },
+  {
+   "t": "10:36",
+   "typ": "hot",
+   "text": "$6 050 för en bil du inte har"
+  },
+  {
+   "t": "10:47",
+   "typ": "vändning",
+   "text": "begär specifikation inom 1 år"
+  },
+  {
+   "t": "10:58",
+   "typ": "lösning",
+   "text": "45 dagar att svara"
+  },
+  {
+   "t": "11:03",
+   "typ": "hot",
+   "text": "stämningen i september"
+  },
+  {
+   "t": "11:12",
+   "typ": "människor",
+   "text": "självhjälpscentret"
+  },
+  {
+   "t": "11:23",
+   "typ": "gåta",
+   "text": "de flesta slutar läsa halvvägs"
+  },
+  {
+   "t": "11:30",
+   "typ": "hot",
+   "text": "nivåkort 10"
+  },
+  {
+   "t": "11:32",
+   "typ": "vändning",
+   "text": "gåtan: bara om varslet kom inom 60 dagar"
+  },
+  {
+   "t": "11:42",
+   "typ": "vändning",
+   "text": "poststämpeln: 6 maj"
+  },
+  {
+   "t": "11:50",
+   "typ": "vändning",
+   "text": "dag 64 – fyra dagar för sent"
+  },
+  {
+   "t": "12:01",
+   "typ": "lösning",
+   "text": "svaret till domstolen"
+  },
+  {
+   "t": "12:12",
+   "typ": "vändning",
+   "text": "fallet avskrivs"
+  },
+  {
+   "t": "12:23",
+   "typ": "hot",
+   "text": "7 år i kreditupplysningen"
+  },
+  {
+   "t": "12:32",
+   "typ": "hot",
+   "text": "rapporteras ändå"
+  },
+  {
+   "t": "12:41",
+   "typ": "vändning",
+   "text": "summeringen"
+  },
+  {
+   "t": "12:54",
+   "typ": "callback",
+   "text": "ny bil kontant, $3 100"
+  },
+  {
+   "t": "13:04",
+   "typ": "callback",
+   "text": "citrondoften tillbaka"
+  },
+  {
+   "t": "13:14",
+   "typ": "callback",
+   "text": "Marisol: Spot fourteen's full"
+  },
+  {
+   "t": "13:24",
+   "typ": "callback",
+   "text": "nya grannen Kai"
+  },
+  {
+   "t": "13:34",
+   "typ": "callback",
+   "text": "03:12 igen – motorljudet"
+  },
+  {
+   "t": "13:44",
+   "typ": "callback",
+   "text": "bilen rullar vidare"
+  },
+  {
+   "t": "13:54",
+   "typ": "callback",
+   "text": "lappen till Kai"
+  },
+  {
+   "t": "14:04",
+   "typ": "callback",
+   "text": "fråga till tittaren"
+  }
+ ],
+ "scenes": [
+  {
+   "say": "It's 3:12 AM. A tow truck is lifting your car out of spot 14.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.22,
+     "expr": "shock",
+     "arms": "reach",
+     "walk_to": 0.3,
+     "holding": "keys",
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "tow_truck",
+      "x": 0.62,
+      "car": "silver sedan",
+      "lift": true
+     },
+     {
+      "type": "sign",
+      "x": 0.9,
+      "text": "SPOT 14"
+     }
+    ]
+   },
+   "chapter": "Level 1: The empty spot",
+   "sfx": "engine"
+  },
+  {
+   "say": "You're only two payments behind, and you run down the stairs in socks.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "reach",
+     "walk_to": 0.46,
+     "holding": "keys",
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "tow_truck",
+      "x": 0.7,
+      "car": "silver sedan",
+      "lift": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Its amber lights swing around the corner, and your car is gone.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "shock",
+     "arms": "down",
+     "walk_to": 0.5,
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "tow_truck",
+      "x": 0.92,
+      "car": "silver sedan",
+      "lift": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your neighbor Marisol leans out in a robe and reads the painted number.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "sad",
+     "arms": "down",
+     "walk_to": 0.4,
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "parking_spot",
+      "x": 0.5,
+      "text": "14",
+      "empty": true
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun",
+      "walk_to": 0.74,
+      "say": "Spot fourteen's empty."
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is your life at every level of getting your car repossessed in California.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "worried",
+     "arms": "down",
+     "walk_to": 0.44,
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "parking_spot",
+      "x": 0.5,
+      "text": "14",
+      "empty": true
+     }
+    ],
+    "note_card": {
+     "text": "FTC: IN MANY STATES, THEY CAN TAKE IT AS SOON AS YOU DEFAULT"
+    }
+   }
+  },
+  {
+   "say": "By the end, you'll know why one cheap postmark ends up worth 6,050 dollars.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "doubt",
+     "arms": "hold",
+     "walk_to": 0.42,
+     "holding": "keys",
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.6,
+      "text": "POSTMARK ?|$6,050"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your work bag is still in that trunk. So is your nephew's car seat, and your first client is at 8.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "worried",
+     "arms": "point",
+     "walk_to": 0.4,
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "parking_spot",
+      "x": 0.5,
+      "text": "14",
+      "empty": true
+     },
+     {
+      "type": "wall_calendar",
+      "x": 0.86,
+      "text": "MAR 3"
+     }
+    ],
+    "note_card": {
+     "text": "CFPB: NO WARNING OR COURT ORDER NEEDED IN MANY STATES"
+    }
+   }
+  },
+  {
+   "say": "Back upstairs, you uncap a red marker and circle today on the kitchen calendar. March 3. You write a small zero in the corner.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "sad",
+     "arms": "point",
+     "walk_to": 0.5,
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "wall_calendar",
+      "x": 0.66,
+      "text": "MAR 3|DAY 0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Here is the first rule, and it surprises almost everyone. In many states, your lender can take the car as soon as you default.",
+   "visual": {
+    "type": "real",
+    "head": "FEDERAL TRADE COMMISSION",
+    "big": "AS SOON AS",
+    "text": "you default on your loan or lease, in many states",
+    "source": "FTC, Vehicle Repossession"
+   }
+  },
+  {
+   "say": "Level one. The empty spot.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL ONE",
+    "sub": "the empty spot"
+   }
+  },
+  {
+   "say": "Default doesn't need a judge. The CFPB says that in many states a lender can repossess without a warning or a court order once you've missed a payment.",
+   "visual": {
+    "type": "real",
+    "head": "CONSUMER FINANCIAL PROTECTION BUREAU",
+    "big": "NO COURT ORDER",
+    "text": "repossession after a missed payment, often without warning",
+    "source": "CFPB, What happens if my car is repossessed?"
+   }
+  },
+  {
+   "say": "The FTC goes further. The lender might be able to take the car at any time, without notice, and come onto your property to do it.",
+   "visual": {
+    "type": "label",
+    "big": "ANY TIME",
+    "text": "without notice, even from your property",
+    "source": "FTC, Vehicle Repossession",
+    "bad": true
+   }
+  },
+  {
+   "say": "At 3:40 you call the police to report it stolen. The dispatcher types for a moment and tells you it isn't stolen. It's been reported as a repossession.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "phone",
+     "outfit": "pajamas"
+    },
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.58,
+      "text": "911 NON-EMERGENCY|3:40 AM"
+     }
+    ],
+    "note_card": {
+     "text": "FTC: THEY MAY TAKE IT WITHOUT NOTICE"
+    }
+   }
+  },
+  {
+   "say": "Level two. The line they can't cross.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL TWO",
+    "sub": "the line they can't cross"
+   },
+   "chapter": "Level 2: The line they can't cross"
+  },
+  {
+   "say": "There is one limit on that night. The FTC says the lender can't breach the peace when it takes the car.",
+   "visual": {
+    "type": "real",
+    "head": "FEDERAL TRADE COMMISSION",
+    "big": "THE PEACE",
+    "text": "a lender can't breach the peace during a repossession",
+    "source": "FTC, Vehicle Repossession"
+   }
+  },
+  {
+   "say": "Breaching the peace means using physical force or threatening to use it. Nobody touched you. You were asleep, and the lot is open to the street.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "point",
+     "walk_to": 0.42
+    },
+    "props": [
+     {
+      "type": "parking_spot",
+      "x": 0.5,
+      "text": "14",
+      "empty": true
+     },
+     {
+      "type": "sign",
+      "x": 0.86,
+      "text": "RESIDENT PARKING"
+     }
+    ],
+    "note_card": {
+     "text": "FTC: BREACH OF THE PEACE = FORCE OR THREAT OF FORCE"
+    }
+   }
+  },
+  {
+   "say": "In the daylight you see the only evidence. Two dark marks where the tires were, and a paper clip from your work badge on the ground.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "sad",
+     "arms": "reach",
+     "walk_to": 0.48
+    },
+    "props": [
+     {
+      "type": "parking_spot",
+      "x": 0.5,
+      "text": "14",
+      "empty": true
+     }
+    ]
+   },
+   "silence": true
+  },
+  {
+   "say": "You go back over the last two months in your head. Your home care agency lost a contract in January, and your hours went from 38 to 22.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.6,
+      "text": "SHIFTS THIS WEEK|22 HRS"
+     }
+    ],
+    "note_card": {
+     "text": "CFPB: A MISSED PAYMENT CAN BE ENOUGH"
+    }
+   }
+  },
+  {
+   "say": "The car payment is 486 dollars, so two missed ones come to 972. In February you paid rent instead. In March you paid the electric bill and your nephew's school trip.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "worried",
+     "arms": "point",
+     "walk_to": 0.44
+    },
+    "props": [
+     {
+      "type": "wall_calendar",
+      "x": 0.66,
+      "text": "FEB: RENT|MAR: POWER"
+     },
+     {
+      "type": "letter",
+      "x": 0.86,
+      "title": "AUTO LOAN",
+      "tag": "$486 / MO"
+     }
+    ]
+   }
+  },
+  {
+   "say": "By 7 the bus app says your route takes an hour and 14 minutes. Your client, Mr. Okafor, needs his vitals checked at 8.",
+   "visual": {
+    "type": "scene",
+    "location": "bus_stop",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "walk_to": 0.38,
+     "holding": "phone"
+    },
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.58,
+      "text": "ROUTE 44|1 HR 14 MIN"
+     }
+    ],
+    "note_card": {
+     "text": "FTC: THEY CAN'T BREACH THE PEACE"
+    }
+   }
+  },
+  {
+   "say": "Your pressure cuff is in the work bag. The work bag is somewhere in a lot you've never seen, inside a car that isn't yours anymore.",
+   "visual": {
+    "type": "closeup",
+    "location": "bus_stop",
+    "expr": "sad",
+    "look": -1,
+    "thought": "MY BAG?",
+    "bad": true
+   }
+  },
+  {
+   "say": "Level three. The list.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL THREE",
+    "sub": "the list"
+   },
+   "chapter": "Level 3: The list"
+  },
+  {
+   "say": "On day 2, an envelope is taped to your door. It's from Delta Line Recovery, a company you've never heard of, and it's a list.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_door",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "doubt",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "NOTICE OF SEIZURE",
+      "tag": "PERSONAL EFFECTS"
+     }
+    ]
+   }
+  },
+  {
+   "say": "California puts a clock on that list. The repossession agency has to give you the inventory no later than 48 hours after it takes the car.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "48 HOURS",
+    "text": "to send you the inventory of what was inside",
+    "source": "Cal. Bus. & Prof. Code 7507.9"
+   }
+  },
+  {
+   "say": "If a weekend or a holiday falls in that window, the agency gets 72 hours. If both do, it gets 96.",
+   "visual": {
+    "type": "label",
+    "big": "72 / 96 HOURS",
+    "text": "when a weekend or a holiday falls in the window",
+    "source": "Cal. Bus. & Prof. Code 7507.9",
+    "bad": false
+   }
+  },
+  {
+   "say": "The list is exact. One black work bag. One pressure cuff. One child car seat, gray. Phone charger. Seven dollars in quarters.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "INVENTORY",
+      "tag": "1 CAR SEAT, GRAY"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. B&P 7507.9: INVENTORY WITHIN 48 HOURS"
+    }
+   }
+  },
+  {
+   "say": "Under it is a second list called charges. The law makes them write it out, an itemization of what they'll bill you for removing and storing your things.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "ITEMIZED",
+    "text": "removal and storage charges for your personal effects",
+    "source": "Cal. Bus. & Prof. Code 7507.9"
+   }
+  },
+  {
+   "say": "Their notice also has to disclose what you'll pay them to store the car itself and the things inside it.",
+   "visual": {
+    "type": "label",
+    "big": "DISCLOSED",
+    "text": "storage charges for the car and your personal effects",
+    "source": "Cal. Bus. & Prof. Code 7507.10",
+    "bad": false
+   }
+  },
+  {
+   "say": "The law also says when that notice of seizure comes. A licensed repossessor has to serve it as soon as possible after taking the car.",
+   "visual": {
+    "type": "label",
+    "big": "AS SOON AS POSSIBLE",
+    "text": "the notice of seizure after the car is recovered",
+    "source": "Cal. Bus. & Prof. Code 7507.10",
+    "bad": false
+   }
+  },
+  {
+   "say": "There's one more number on the page, in capital letters. Your things will be disposed of after 60 days, if unclaimed.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "IF UNCLAIMED",
+      "tag": "60 DAYS"
+     },
+     {
+      "type": "wall_calendar",
+      "x": 0.86,
+      "text": "DAY 2"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That number is in the law, too. Personal effects have to be stored for at least 60 days, and only after that can they be thrown away.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "60 DAYS",
+    "text": "minimum time your personal effects must be stored",
+    "source": "Cal. Bus. & Prof. Code 7507.9"
+   }
+  },
+  {
+   "say": "Level four. The yard.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL FOUR",
+    "sub": "the yard"
+   },
+   "chapter": "Level 4: The yard"
+  },
+  {
+   "say": "Marisol drives you out to the storage yard on her day off. It's behind a chain-link fence near the freeway, with a window and a buzzer.",
+   "visual": {
+    "type": "scene",
+    "location": "repo_yard",
+    "shot": "wide",
+    "hero": {
+     "x": 0.28,
+     "expr": "worried",
+     "arms": "down",
+     "walk_to": 0.4
+    },
+    "props": [
+     {
+      "type": "fence",
+      "x": 0.7
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.84,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun",
+      "walk_to": 0.62
+     }
+    ],
+    "note_card": {
+     "text": "CAL. B&P 7507.9: STORED AT LEAST 60 DAYS"
+    }
+   }
+  },
+  {
+   "say": "Through the fence you can see your car in the third row. Same dent in the bumper. Same air freshener, shaped like a lemon.",
+   "visual": {
+    "type": "scene",
+    "location": "repo_yard",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "reach",
+     "walk_to": 0.44
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.72,
+      "text": "ROW 3",
+      "color": "silver"
+     },
+     {
+      "type": "fence",
+      "x": 0.6
+     }
+    ]
+   },
+   "silence": true
+  },
+  {
+   "say": "The man at the window, Benny, slides your work bag and the car seat under a gate. You sign for them on a clipboard.",
+   "visual": {
+    "type": "scene",
+    "location": "repo_yard",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "bag"
+    },
+    "props": [
+     {
+      "type": "car_seat",
+      "x": 0.56
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "navy",
+      "name": "Benny",
+      "hair": "short",
+      "say": "Sign by the X.",
+      "cap": true
+     }
+    ],
+    "note_card": {
+     "text": "CAL. B&P 7507.10: STORAGE CHARGES MUST BE DISCLOSED"
+    }
+   }
+  },
+  {
+   "say": "He asks about the license plates. If you want them, he says, they're on a shelf in the back. They can't charge you more than 60 days for those.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "60 DAYS MAX",
+    "text": "storage the agency can charge you for the license plates",
+    "source": "Cal. Bus. & Prof. Code 7507.9"
+   }
+  },
+  {
+   "say": "Not every state goes that far. The FTC says that only in some states does the lender have to tell you what was found and how to get it back.",
+   "visual": {
+    "type": "label",
+    "big": "SOME STATES",
+    "text": "must tell you what personal items were found",
+    "source": "FTC, Vehicle Repossession",
+    "bad": false
+   }
+  },
+  {
+   "say": "You ask the only question that matters. Can you just pay him and drive it home? Benny shakes his head and points at a phone number.",
+   "visual": {
+    "type": "scene",
+    "location": "repo_yard",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "doubt",
+     "arms": "point"
+    },
+    "props": [
+     {
+      "type": "sign",
+      "x": 0.64,
+      "text": "RELEASES: CALL LENDER"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.82,
+      "outfit": "navy",
+      "name": "Benny",
+      "hair": "short",
+      "say": "That's the lender's call.",
+      "cap": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "In Marisol's car, you call the lender. A woman named Courtney reads your account and says a letter is coming, with your options and a date.",
+   "visual": {
+    "type": "scene",
+    "location": "car_interior",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.58,
+      "text": "MESA AUTO FINANCE"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. B&P 7507.9: PLATES, MAX 60 DAYS STORAGE"
+    }
+   }
+  },
+  {
+   "say": "You ask when. She says it goes out in the mail. Marisol starts the engine and says it again, softer this time.",
+   "visual": {
+    "type": "scene",
+    "location": "car_interior",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "sad",
+     "arms": "down"
+    },
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun",
+      "say": "Spot fourteen's still empty."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Level five. The waiting.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL FIVE",
+    "sub": "the waiting"
+   },
+   "chapter": "Level 5: The waiting"
+  },
+  {
+   "say": "Every night you cross off one more square on the calendar. You take two buses to work, and your client sees you're late twice in one week.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "sad",
+     "arms": "point",
+     "walk_to": 0.52
+    },
+    "props": [
+     {
+      "type": "wall_calendar",
+      "x": 0.66,
+      "text": "DAY 21"
+     }
+    ],
+    "note_card": {
+     "text": "FTC: LENDER CAN'T KEEP YOUR THINGS UNTIL TIME PASSES"
+    }
+   }
+  },
+  {
+   "say": "Mr. Okafor doesn't complain. He gives you a bus pass his late wife never used, still in its plastic sleeve.",
+   "visual": {
+    "type": "scene",
+    "location": "client_home",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "hold",
+     "walk_to": 0.38,
+     "holding": "bag"
+    },
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "brown",
+      "name": "Mr. Okafor",
+      "hair": "gray",
+      "say": "Take it. She'd want it used.",
+      "glasses": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "The California rule for the letter you're waiting for is precise. The lender has to give at least 15 days' written notice before it sells the car.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "15 DAYS",
+    "text": "written notice before the lender disposes of the car",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "If the notice is mailed to someone outside California, it's 20 days instead of 15.",
+   "visual": {
+    "type": "label",
+    "big": "20 DAYS",
+    "text": "when the notice is mailed outside California",
+    "source": "Cal. Civil Code 2983.2",
+    "bad": false
+   }
+  },
+  {
+   "say": "It can be served in person, or sent by certified mail, return receipt requested, or plain first-class mail. Yours will come first class.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_mailbox",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "doubt",
+     "arms": "reach",
+     "walk_to": 0.44
+    },
+    "props": [
+     {
+      "type": "mailbox",
+      "x": 0.6,
+      "text": "14B",
+      "open": true
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: AT LEAST 15 DAYS' NOTICE"
+    }
+   }
+  },
+  {
+   "say": "And the statute adds a second clock, the one almost nobody reads. The notice has to be given within 60 days of the repossession.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "WITHIN 60 DAYS",
+    "text": "of the repossession, the notice of intent must be given",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "Day 30 comes and goes. Day 45. On day 58 you stop checking the mailbox, because you're starting to think nothing is coming at all.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "sad",
+    "look": -1,
+    "thought": "DAY 58",
+    "bad": true
+   }
+  },
+  {
+   "say": "Level six. The envelope.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL SIX",
+    "sub": "the envelope"
+   },
+   "chapter": "Level 6: The envelope"
+  },
+  {
+   "say": "It comes on a Thursday in May, in a plain white envelope. Notice of Intent to Dispose of Motor Vehicle, it says, in bold.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_mailbox",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "walk_to": 0.38,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "NOTICE OF INTENT",
+      "tag": "TO DISPOSE"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: GIVEN WITHIN 60 DAYS"
+    }
+   }
+  },
+  {
+   "say": "Inside are the options the law requires it to list. First, a right to redeem the car, by paying everything you still owe on the contract.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "REDEEM",
+    "text": "by paying in full what you owe on the contract",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "Your payoff is 11,460 dollars. You have 312 in checking and a jar of quarters on the counter.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.58,
+      "title": "PAYOFF",
+      "tag": "$11,460"
+     },
+     {
+      "type": "jar",
+      "x": 0.82,
+      "text": "$312"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Second, a conditional right to reinstate. That means catching up instead of paying it all, until 15 days after the notice was given or mailed.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "REINSTATE",
+    "text": "a conditional right, for 15 days after the notice",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "Reinstating isn't unlimited. Nolo's summary of the rule says you can do it once every 12 months, and twice at most over the life of the loan.",
+   "visual": {
+    "type": "label",
+    "big": "1 IN 12 MONTHS",
+    "text": "and no more than twice over the loan",
+    "source": "Nolo, Notices in a California car repossession",
+    "bad": false
+   }
+  },
+  {
+   "say": "Reinstating would cost 1,944 dollars by now. Four missed payments, plus repossession and storage fees that keep adding a line every week.",
+   "visual": {
+    "type": "board",
+    "title": "TO GET IT BACK",
+    "lines": [
+     "4 missed payments: $1,944",
+     "repossession + storage fees",
+     "or pay it all: $11,460"
+    ],
+    "result": "you have $312"
+   }
+  },
+  {
+   "say": "The notice also has to warn you what a shortfall would cost. You'd owe the deficiency balance, plus interest at the rate in your contract.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "PLUS INTEREST",
+    "text": "a deficiency balance grows at the contract rate",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "You don't look at the postmark. You're reading the bold warning on the back, the one the statute makes them print in capital letters.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "YOU MAY BE SUBJECT",
+      "tag": "TO SUIT"
+     }
+    ],
+    "note_card": {
+     "text": "NOLO: REINSTATE ONCE PER 12 MONTHS, TWICE MAX"
+    }
+   }
+  },
+  {
+   "say": "It says you may be subject to suit and liability if the car sells for less than what you owe.",
+   "visual": {
+    "type": "label",
+    "big": "SUBJECT TO SUIT",
+    "text": "if the sale doesn't cover what you owe",
+    "source": "Cal. Civil Code 2983.2",
+    "bad": true
+   }
+  },
+  {
+   "say": "Level seven. Ten more days.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL SEVEN",
+    "sub": "ten more days"
+   },
+   "chapter": "Level 7: Ten more days"
+  },
+  {
+   "say": "There's one line you almost miss, in small print near the bottom. You can ask for more time, but only if you ask in writing.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "+10 DAYS",
+    "text": "added to the redemption period, on written request",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "You write the request by hand on a page from your nephew's notebook. You scan it at the library and mail a copy too.",
+   "visual": {
+    "type": "scene",
+    "location": "library",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.42,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "scanner",
+      "x": 0.62
+     },
+     {
+      "type": "letter",
+      "x": 0.82,
+      "title": "REQUEST",
+      "tag": "10 MORE DAYS"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: WRITTEN REQUEST = 10 MORE DAYS"
+    }
+   }
+  },
+  {
+   "say": "Then you try to find 1,944 dollars in 25 days. You pick up four weekend shifts and sell the TV you bought for the Super Bowl.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "worried",
+     "arms": "point",
+     "walk_to": 0.5
+    },
+    "props": [
+     {
+      "type": "wall_calendar",
+      "x": 0.66,
+      "text": "+10 DAYS"
+     },
+     {
+      "type": "jar",
+      "x": 0.84,
+      "text": "$1,120"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Marisol offers 300 dollars from her coffee can. You take it, and you both pretend it's a loan.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_door",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "sad",
+     "arms": "hold",
+     "walk_to": 0.4
+    },
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun",
+      "walk_to": 0.62,
+      "say": "Pay me when the spot's full."
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: +10 DAYS ON WRITTEN REQUEST"
+    }
+   }
+  },
+  {
+   "say": "On the last day you have 1,420 dollars in a jar. Courtney on the phone is polite and exact. It isn't enough.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "sad",
+    "look": -1,
+    "thought": "$524 SHORT",
+    "bad": true
+   },
+   "silence": true
+  },
+  {
+   "say": "Level eight. The auction.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL EIGHT",
+    "sub": "the auction"
+   },
+   "chapter": "Level 8: The auction"
+  },
+  {
+   "say": "Your notice already told you where it would happen. For a public sale, the CFPB says the lender must tell you the date, the time and the place.",
+   "visual": {
+    "type": "real",
+    "head": "CONSUMER FINANCIAL PROTECTION BUREAU",
+    "big": "DATE, TIME, PLACE",
+    "text": "you must be told for a public sale",
+    "source": "CFPB, What happens if my car is repossessed?"
+   }
+  },
+  {
+   "say": "You go, mostly so you can say goodbye to the lemon air freshener. Rows of cars wait under a tin roof, numbers painted on the windshields.",
+   "visual": {
+    "type": "scene",
+    "location": "auction_lot",
+    "shot": "wide",
+    "hero": {
+     "x": 0.28,
+     "expr": "sad",
+     "arms": "down",
+     "walk_to": 0.4
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.66,
+      "text": "LOT 117",
+      "color": "silver"
+     }
+    ],
+    "note_card": {
+     "text": "CFPB: PUBLIC SALE = DATE, TIME AND PLACE IN WRITING"
+    }
+   }
+  },
+  {
+   "say": "Lot 117 takes 40 seconds. The auctioneer starts at 4,000, a man in a gray hoodie raises a card, and it's done at 5,900 dollars.",
+   "visual": {
+    "type": "scene",
+    "location": "auction_lot",
+    "shot": "wide",
+    "hero": {
+     "x": 0.28,
+     "expr": "shock",
+     "arms": "down"
+    },
+    "props": [
+     {
+      "type": "sign",
+      "x": 0.62,
+      "text": "LOT 117|SOLD $5,900"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.84,
+      "outfit": "gray",
+      "name": "Bidder",
+      "hair": "short",
+      "say": "Fifty-nine."
+     }
+    ]
+   }
+  },
+  {
+   "say": "A private sale would work differently. Then the lender only has to tell you the date after which your car could be sold.",
+   "visual": {
+    "type": "label",
+    "big": "PRIVATE SALE",
+    "text": "you're told the date after which it could be sold",
+    "source": "CFPB, What happens if my car is repossessed?",
+    "bad": false
+   }
+  },
+  {
+   "say": "If it had sold for more than you owed, the extra would be yours. The statute says any surplus goes back to the buyer within 45 days of the sale.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "45 DAYS",
+    "text": "to return any surplus after the sale",
+    "source": "Cal. Civil Code 2983.2"
+   }
+  },
+  {
+   "say": "There is no surplus. 5,900 dollars is about half of what you owed, and you already know what the other half is called.",
+   "visual": {
+    "type": "closeup",
+    "location": "auction_lot",
+    "expr": "sad",
+    "look": 1,
+    "thought": "THE OTHER HALF",
+    "bad": true
+   }
+  },
+  {
+   "say": "Level nine. The other half.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL NINE",
+    "sub": "the other half"
+   },
+   "chapter": "Level 9: The other half"
+  },
+  {
+   "say": "The FTC has a word for it. If you owed 15,000 dollars and the car brought in 8,000, the 7,000 dollar gap is called the deficiency.",
+   "visual": {
+    "type": "real",
+    "head": "FEDERAL TRADE COMMISSION",
+    "big": "DEFICIENCY",
+    "text": "what's left when the sale doesn't cover the loan",
+    "source": "FTC, Vehicle Repossession"
+   }
+  },
+  {
+   "say": "The CFPB uses smaller numbers. Owe 10,000, sell for 7,500, and you owe the 2,500 dollar deficiency plus the fees for repossessing it.",
+   "visual": {
+    "type": "real",
+    "head": "CONSUMER FINANCIAL PROTECTION BUREAU",
+    "big": "$2,500",
+    "text": "owed on $10,000 after a $7,500 sale, plus repo fees",
+    "source": "CFPB, What happens if my car is repossessed?"
+   }
+  },
+  {
+   "say": "Yours comes in July. Balance 11,460, plus 490 dollars in repossession and sale costs, minus the 5,900. You owe 6,050 dollars for a car you don't have.",
+   "visual": {
+    "type": "board",
+    "title": "THE OTHER HALF",
+    "lines": [
+     "balance owed: $11,460",
+     "repo + sale costs: $490",
+     "sold for: minus $5,900"
+    ],
+    "result": "deficiency: $6,050"
+   }
+  },
+  {
+   "say": "You have a right to see how they got there. L.A. County's consumer guide says you can ask for an itemized statement up to a year after the sale.",
+   "visual": {
+    "type": "label",
+    "big": "1 YEAR",
+    "text": "to ask for an itemized statement of the sale",
+    "source": "L.A. County DCBA, Vehicle Repossessions",
+    "bad": false
+   }
+  },
+  {
+   "say": "Once you ask, the finance company has 45 days to send it.",
+   "visual": {
+    "type": "scene",
+    "location": "library",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "REQUEST",
+      "tag": "ITEMIZED STATEMENT"
+     }
+    ],
+    "note_card": {
+     "text": "L.A. COUNTY DCBA: 45 DAYS TO SEND THE STATEMENT"
+    }
+   }
+  },
+  {
+   "say": "In September, the statement is replaced by something heavier. A summons. Mesa Auto Finance is suing you for 6,050 dollars, plus interest.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_door",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "shock",
+     "arms": "hold",
+     "walk_to": 0.38,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "SUMMONS",
+      "tag": "$6,050 + INTEREST"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You take it to the court's self-help center on a Tuesday. The woman at the desk prints the statute and slides it across, with a highlighter.",
+   "visual": {
+    "type": "scene",
+    "location": "self_help_center",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "letter"
+    },
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "teal",
+      "name": "Dolores",
+      "hair": "long",
+      "say": "Read the whole section.",
+      "glasses": true
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: SURPLUS BACK WITHIN 45 DAYS"
+    }
+   }
+  },
+  {
+   "say": "She doesn't tell you what to do. She just says most people read the top half and stop.",
+   "visual": {
+    "type": "closeup",
+    "location": "self_help_center",
+    "expr": "doubt",
+    "look": -1,
+    "thought": "PAGE 2?",
+    "bad": true
+   }
+  },
+  {
+   "say": "Level ten. The postmark.",
+   "visual": {
+    "type": "daycard",
+    "label": "LEVEL TEN",
+    "sub": "the postmark"
+   },
+   "chapter": "Level 10: The postmark"
+  },
+  {
+   "say": "On page two, the sentence is plain. You're liable for a deficiency only if the notice was given within 60 days of the repossession.",
+   "visual": {
+    "type": "real",
+    "head": "CALIFORNIA LAW",
+    "big": "ONLY IF",
+    "text": "the notice was given within 60 days of the repossession",
+    "source": "Cal. Civil Code 2983.2"
+   },
+   "silence": true
+  },
+  {
+   "say": "You dig the white envelope out of the kitchen drawer. The postmark is stamped in purple ink. May 6.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "shock",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.6,
+      "text": "POSTMARK|MAY 6"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You turn to the calendar and count the red squares from March 3. The car was taken on day zero. The notice left the post office on day 64.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.36,
+     "expr": "shock",
+     "arms": "point",
+     "walk_to": 0.52
+    },
+    "props": [
+     {
+      "type": "wall_calendar",
+      "x": 0.66,
+      "text": "MAR 3 TO MAY 6|DAY 64"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: DEFICIENCY ONLY IF NOTICE WITHIN 60 DAYS"
+    }
+   }
+  },
+  {
+   "say": "Four days late. That's why the postmark is worth 6,050 dollars. That's the answer you file with the court, with a copy of the envelope stapled on top.",
+   "visual": {
+    "type": "scene",
+    "location": "court_hall",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.42,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.62,
+      "text": "MAY 6|DAY 64"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Six weeks later, Mesa's lawyer files a request to dismiss the case. It's one page long. It doesn't say why, and it doesn't have to.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "hero": {
+     "x": 0.34,
+     "expr": "smirk",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.6,
+      "title": "REQUEST FOR DISMISSAL",
+      "tag": "1 PAGE"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: NOTICE WITHIN 60 DAYS OF REPOSSESSION"
+    }
+   }
+  },
+  {
+   "say": "Here is what the envelope doesn't erase. The CFPB says a repossession can stay on your credit reports for up to seven years.",
+   "visual": {
+    "type": "real",
+    "head": "CONSUMER FINANCIAL PROTECTION BUREAU",
+    "big": "7 YEARS",
+    "text": "a repossession can stay on your credit reports",
+    "source": "CFPB, What happens if my car is repossessed?"
+   }
+  },
+  {
+   "say": "The FTC adds the other part. Even after the car is gone, the creditor may still report the late payments and the repossession.",
+   "visual": {
+    "type": "label",
+    "big": "STILL REPORTED",
+    "text": "late payments and the repossession itself",
+    "source": "FTC, Vehicle Repossession",
+    "bad": true
+   }
+  },
+  {
+   "say": "You paid 486 dollars a month for 19 months on a car that sold for 5,900 dollars in 40 seconds. You'll be applying for the next one with that on your file.",
+   "visual": {
+    "type": "board",
+    "title": "WHAT SPOT 14 COST",
+    "lines": [
+     "19 payments made: $9,234",
+     "car sold for: $5,900",
+     "deficiency claimed: $6,050"
+    ],
+    "result": "on your credit up to 7 years"
+   },
+   "chapter": "The end: What it cost"
+  },
+  {
+   "say": "In November you buy a 2011 hatchback from a coworker's cousin, for 3,100 dollars in cash. No loan. It smells like old french fries.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "hold",
+     "walk_to": 0.42,
+     "holding": "keys"
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.6,
+      "text": "2011 HATCHBACK",
+      "color": "blue"
+     }
+    ],
+    "note_card": {
+     "text": "CFPB: A REPOSSESSION CAN STAY UP TO 7 YEARS"
+    }
+   }
+  },
+  {
+   "say": "You park it in spot 14 and hang the lemon air freshener from the mirror. Benny mailed it back with the plates, in a padded envelope.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "smirk",
+     "arms": "reach",
+     "walk_to": 0.5
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.6,
+      "text": "14",
+      "color": "blue"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Marisol comes down the stairs with her coffee can and doesn't say anything about the 300 dollars. She just looks at the asphalt and smiles.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.56,
+      "text": "14",
+      "color": "blue"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.82,
+      "outfit": "orange",
+      "name": "Marisol",
+      "hair": "gray_bun",
+      "walk_to": 0.72,
+      "say": "Spot fourteen's full."
+     }
+    ],
+    "note_card": {
+     "text": "CFPB: UP TO 7 YEARS ON YOUR CREDIT REPORTS"
+    }
+   }
+  },
+  {
+   "say": "A month later, a new neighbor named Kai moves into 2C. He has a nearly new pickup and a payment app that pings at 6.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_day",
+    "shot": "wide",
+    "hero": {
+     "x": 0.28,
+     "expr": "neutral",
+     "arms": "down"
+    },
+    "props": [
+     {
+      "type": "car",
+      "x": 0.7,
+      "text": "SPOT 15",
+      "color": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.86,
+      "outfit": "green",
+      "name": "Kai",
+      "hair": "short",
+      "walk_to": 0.76,
+      "say": "Morning!"
+     }
+    ],
+    "note_card": {
+     "text": "FTC: LATE PAYMENTS CAN STILL BE REPORTED"
+    }
+   }
+  },
+  {
+   "say": "At 3:12 one night, you hear a diesel engine slow down in the lot. You get up, pull back the curtain, and count the spots.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "reach",
+     "walk_to": 0.36
+    },
+    "props": [
+     {
+      "type": "tow_truck",
+      "x": 0.74,
+      "car": "silver sedan",
+      "lift": false
+     }
+    ]
+   },
+   "silence": true
+  },
+  {
+   "say": "The truck idles beside spot 15 for a long moment. Then it keeps rolling, out past the dumpsters, and the street goes quiet again.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_lot_night",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "sad",
+     "arms": "down"
+    },
+    "props": [
+     {
+      "type": "tow_truck",
+      "x": 0.9,
+      "car": "silver sedan",
+      "lift": false
+     },
+     {
+      "type": "car",
+      "x": 0.56,
+      "text": "SPOT 15",
+      "color": "red"
+     }
+    ],
+    "note_card": {
+     "text": "CAL. CIVIL CODE 2983.2: 15 DAYS' NOTICE BEFORE ANY SALE"
+    }
+   }
+  },
+  {
+   "say": "In the morning you tape a piece of paper to Kai's door. It's one line, in red marker. Count the days. Keep the envelope.",
+   "visual": {
+    "type": "scene",
+    "location": "apt_door",
+    "shot": "wide",
+    "hero": {
+     "x": 0.32,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.4,
+     "holding": "letter"
+    },
+    "props": [
+     {
+      "type": "letter",
+      "x": 0.62,
+      "title": "COUNT THE DAYS.",
+      "tag": "KEEP THE ENVELOPE."
+     }
+    ]
+   }
+  },
+  {
+   "say": "So tell the truth in the comments. Do you know where your car is right now, and how many days behind it would take to lose it?",
+   "visual": {
+    "type": "label",
+    "big": "SPOT 14",
+    "text": "do you know how many days behind it takes?",
+    "source": null,
+    "bad": false
+   }
+  }
+ ],
+ "seo": {
+  "title": "Your Life at Every Level of Getting Your Car Repossessed",
+  "title_b": "Your Car Got Repossessed at 3:12 AM. Every Level After",
+  "sokfras": "your life at every level of",
+  "sokfras_kalla": "YouTubes sökförslag 29/11 i TREND_2026-11-29 ('your life at every level of' → attractiveness, wealth, net worth …). Egna sökförslag för 'what happens if your car gets repossessed' kunde inte hämtas i körningen (WebFetch mot suggestqueries nekades: permission ej besvarad) – render-körningen kontrollerar frasen i Chrome.",
+  "hook": "It's 3:12 AM and a tow truck is lifting your car out of spot 14. This is every level of a California car repossession, from the empty spot to the postmark that decides whether you owe $6,050.",
+  "summary": "Your car is repossessed at 3:12 in the morning, two payments behind. This video follows a made-up home care aide in California through every level of getting your car repossessed, in time order: why a lender can take a car as soon as you default and without a court order (FTC, CFPB), what 'breach of the peace' means, the inventory of your personal effects within 48 hours (72 or 96 with weekends and holidays) and the 60-day storage rule (Bus. & Prof. Code 7507.9), itemized storage charges and the 60-day cap on plate storage, the Notice of Intent to Dispose with at least 15 days' notice (20 outside California), the right to redeem, the conditional right to reinstate and the 10-day extension on written request (Civil Code 2983.2), the public auction, the 45-day surplus rule, what a deficiency is, the itemized statement, the deficiency lawsuit, the 60-day notice rule that ties the deficiency to the date the notice was given, and why a repossession can stay on a credit report for up to seven years.\n\nEveryone in this story is made up, and so are the lender, the repossession company, the dollar amounts ($486, $11,460, $1,944, $5,900, $490, $6,050), the dates and the outcome of the case. The rules come from the sources listed below. Real cases depend on the contract, the facts and the state.",
+  "disclaimer": "This video explains general U.S. and California consumer rules about vehicle repossession for education and entertainment. It is not legal advice, and nothing in it tells you what to do in your own case. Laws differ by state and change over time. If your car is repossessed, read every notice you receive, check the official sources, and talk to a licensed attorney, a legal aid office or your court's self-help center.",
+  "keywords": [
+   "your life at every level of",
+   "your life at every level",
+   "car repossession",
+   "car repossessed",
+   "what happens if your car gets repossessed",
+   "repo",
+   "repossession california",
+   "notice of intent to dispose",
+   "deficiency balance",
+   "reinstate car loan",
+   "repossession personal property",
+   "repossession credit report 7 years"
+  ],
+  "sources": [
+   {
+    "title": "FTC – Vehicle Repossession (default, no notice, breach of the peace, deficiency example, credit report)",
+    "url": "https://www.consumer.ftc.gov/articles/vehicle-repossession"
+   },
+   {
+    "title": "CFPB – What happens if my car is repossessed? (no warning or court order, public/private sale notice, 7 years on credit reports)",
+    "url": "https://www.consumerfinance.gov/ask-cfpb/what-happens-if-my-car-is-repossessed-en-865/"
+   },
+   {
+    "title": "Cal. Civil Code 2983.2 (15/20 days' notice, delivery, within 60 days, redeem, reinstate, +10 days, warning, surplus 45 days)",
+    "url": "https://codes.findlaw.com/ca/civil-code/civ-sect-2983-2/"
+   },
+   {
+    "title": "Cal. Bus. & Prof. Code 7507.9 (inventory 48/72/96 hours, 60 days storage, itemized charges, plates max 60 days)",
+    "url": "https://california.public.law/codes/ca_bus_and_prof_code_section_7507.9"
+   },
+   {
+    "title": "Cal. Bus. & Prof. Code 7507.10 (notice of seizure, disclosure of storage charges)",
+    "url": "https://codes.findlaw.com/ca/business-and-professions-code/bpc-sect-7507-10/"
+   },
+   {
+    "title": "Nolo – Notices you'll get in a California car repossession (reinstate once per 12 months, twice max)",
+    "url": "https://www.nolo.com/legal-encyclopedia/notices-you-ll-get-in-a-california-car-repossession.html"
+   },
+   {
+    "title": "L.A. County DCBA – Vehicle Repossessions (itemized statement: 1 year to ask, 45 days to send)",
+    "url": "https://dcba.lacounty.gov/portfolio/vehicle-repossessions/"
+   }
+  ],
+  "question": "Do you know where your car is right now, and how many days behind it would take to lose it?",
+  "pinned_comment": "Honest question: if your car disappeared at 3 AM tonight, would your first call be the police or the lender?",
+  "hashtags": [
+   "#carrepossession",
+   "#lawexplained",
+   "#california"
+  ],
+  "playlist": "What Really Happens After... (Every Stage, U.S. Law Explained)",
+  "chapters_note": "kapitel = 'chapter'-fälten: Level 1: The empty spot / Level 2: The line they can't cross / Level 3: The list / Level 4: The yard / Level 5: The waiting / Level 6: The envelope / Level 7: Ten more days / Level 8: The auction / Level 9: The other half / Level 10: The postmark / The end: What it cost"
+ },
+ "thumb": {
+  "kind": "dac_semireal",
+  "klickfraga": "Bilen lyfts bort av en bärgare klockan 03:12 medan du står i strumplästen med nyckeln – vad händer på varje nivå efter det, och kan du någonsin få tillbaka den?",
+  "hot_i_bild": "Bärgningsbilen med den silverfärgade bilen på lyftet, jättestor i vänster halva under gula varningsljus; den tomma parkeringsrutan med målad '14' i förgrunden; hjälten stor i höger tredjedel (≈60 % av höjden) i pyjamas, chockad, med nyckeln i handen.",
+  "hjalte_andel": 60,
+  "textord": 3,
+  "skiljer_sig": "Förra DAC (dac-27, IRS): inomhus i varmt kök, ett papper som hot, text '30 DAYS'. dac-26 (Mexiko): dagsljus, rondell, '48 HOURS'. Nu: natt-exteriör med starkt gult ljus från bärgaren (ljus mot mörk bakgrund, inte helt mörk – gatlykta + ljuskägla), ett FORDON som hot och en klocktid '3:12 AM' i stället för belopp eller frist.",
+  "jamfor_ark": "chk/jamfor-dac-2026-11-29.png",
+  "jamfor_mot": [
+   "DqyGPrK3LGQ (Baldy POV, Every Pilot Rank)",
+   "Your Life at Every Level of Living Off the Grid (Honest Life POV, 678 751 – Action 23/11)",
+   "TpfCu6sXmLA (vår Mexiko-video)"
+  ],
+  "forsta_scen_matchar": "Scen 1 (0–6 s) är miniatyr A i rörelse: samma parkering (apt_lot_night), bärgaren lyfter den silverfärgade bilen ur ruta 14, hjälten i pyjamas springer fram med nyckeln, skylten SPOT 14.",
+  "soktest": "D0 från TREND_2026-11-29 + WebSearch 29/11: ingen video med titeln 'Your Life at Every Level of Getting Your Car Repossessed' hittades; träffarna om repossession är nyhetsklipp (dailydot, motor1) och rådgivningsartiklar, inga 'Every Level'-videor. YouTube-topplistan kunde inte läsas från molnet – render-körningen gör om D0/C3 i Chrome.",
+  "variants": [
+   {
+    "id": "A",
+    "layout": "bärgaren med bilen jättestor till vänster, tom ruta '14' i förgrunden, hjälten stor i höger tredjedel, text uppe till vänster",
+    "text": "LEVEL 1",
+    "label": "3:12 AM (gul undertitel)",
+    "scene": "parkering vid flerfamiljshus på natten, gatlykta + bärgarens gula ljus gör bilden ljus nog (inte helt mörk), hjälten i pyjamas och strumpor, chockad; inga logotyper"
+   },
+   {
+    "id": "B",
+    "layout": "ANNAN bild: jättestort vitt kuvert med lila poststämpel 'MAY 6' i förgrunden, hjälten liten och pekar på en väggkalender",
+    "text": "64 DAYS",
+    "label": "4 DAYS LATE (gul)",
+    "scene": "dagsljust kök, väggkalender med röda kryss"
+   },
+   {
+    "id": "C",
+    "layout": "ANNAN bild: bilen bakom ett kedjestängsel i en depå, hjälten med handen på staketet",
+    "text": "$6,050?",
+    "label": null,
+    "scene": "bärgningsdepå i eftermiddagssol vid motorvägen (DAC får ha fråga)"
+   }
+  ],
+  "gemini_prompt_A": "Create an image, 16:9 landscape, clean semi-realistic illustration, thin dark outlines, muted realistic colors. Apartment parking lot at night, warm streetlight and bright amber flashing lights from a tow truck lighting the scene. A tow truck lifting a silver sedan fills the left half, large. A painted parking space number '14' on the asphalt in the foreground. The main character, a man in a gray hoodie over pajama pants and socks, is in the right third, large (head and upper body at least 55% of frame height), shocked, holding a car key, looking at the tow truck. Strong light on the character, darker background. Empty space top left for text. No text, no logos, no brand names, no real people."
+ },
+ "forbattring": {
+  "forra_videon": "Senaste DAC: TpfCu6sXmLA 'Your Life at Every Level of a Rental Car Crash in Mexico' (29/11 00:30, Public ej bekräftad, inga Studio-siffror än). Före: K2lPH0w1HYk (självkassan) 1 exponering vid 2 h; b1w06aHERrc 3 exp på 14 h (KLICK_2026-11-25/26). DAC 28 d (TITTARTID_ANALYS 23/11): 663 exp, 3,8 % CTR, 4:37 snitt. Inga nyare Studio-siffror finns i projektet.",
+  "problem": "De senaste DAC-ämnena (gripande, Mexiko, IRS) är antingen smala eller abstrakta i första bilden (ett papper); exponeringarna är nästan noll, och DUI-mallens styrka – en vardaglig händelse som syns i bild från bildruta 0 – har inte använts sedan krocken 21/11.",
+  "andring": "En händelse som miljontals bilägare fruktar och som SYNS från bildruta 0 (bärgaren lyfter bilen 03:12), i DUI-mallens tidsordning dag 0 → dag 64 → auktionen → stämningen. Två klockor som tittaren räknar med (15+10 dagar för att få tillbaka bilen, 60 dagar för varslet) och en gåta – poststämpeln – som planteras 0:16 och löses av kalendern från första minuten. Pyjamas-scenen ersätter papperet som krok.",
+  "forvantat": "CTR ≥ 4 % (fordon + klocktid i miniatyren, trendtitel), ≥ 55 % kvar vid 0:30, ≥ 35 % vid 2:00, snittvisning ≥ 5:00.",
+  "referens": "Honest Life POV 'Your Life at Every Level of Living Off the Grid' (678 751 visningar, månad, Action 23/11 i TREND_2026-11-29) + Baldy POV DqyGPrK3LGQ + vår DUI-video nQH7-SvcInA (3,8 % CTR, 5:49). Transkript kunde inte hämtas: ingen Chrome i molnkörningen (youtube-transcriber kräver den), tubealfred/vidIQ användes inte (inga krediter kontrollerade). Kroken 0/5/10/20/30 s enligt DAC_STANDARD 2 och FORMAT_BLUEPRINT DAC: 0 s händelsen + insats i du-form (03:12, plats 14, $972), ~6 s bilen försvinner, ~11 s grannen reagerar ('Spot fourteen's empty'), ~16 s löftet, ~21 s gåtan (poststämpeln, $6 050), ~26 s väskan och bilbarnstolen, ~32 s kalendern (motivet).",
+  "vi_slår_den_med": "Verkliga klockor som tittaren kan använda samma dag (48/72/96 timmar för listan, 60 dagars förvaring, 15/20 dagars varsel, +10 dagar skriftligen, 45 dagar för överskott och specifikation, 1 år, 7 år) med paragraf på skärmen var ≤30:e s, plus ett slut där en detalj från första minuten (kalendern som börjar på noll) avgör $6 050.",
+  "trend": {
+   "fras": "your life at every level of",
+   "kalla": "TREND_2026-11-29 (sökförslag 29/11 'your life at every level of' → wealth, net worth, homeless …; Action-siffror 23/11) + WebSearch 29/11.",
+   "trendvideo": "Your Life at Every Level of Living Off the Grid – Honest Life POV – 678 751 (månad); Your Life at Every Level of Financing a $71,850 Backyard Pool – Mr.Beanie – 17 021 (vecka) (pengar/bil-skuld i 'Every Level'-mallen)",
+   "andrat": "'Your Life at Every Level of …' på ett skuldämne som QM:s publik också söker (bilskuld – jfr QM:s $68K-trucks MjRogpkdeOA och TREND 29/11 '$100 000 trucks on average salaries'). Titeln 'Your Life at Every Level of a 3:12 AM Car Repossession' valdes bort: titellikhet 0,71 mot dac-26 (originalitet.py max 0,70)."
+  }
+ },
+ "experiment": {
+  "variable": "händelse som syns i bildruta 0 (fordon bärgas) i stället för ett papper/kort",
+  "metric": "CTR, 0:30-andel, snittvisning",
+  "decide_at": "48 h + jämförelse mot TpfCu6sXmLA och dac-27"
+ },
+ "hooks_kandidater": {
+  "A_vald": "It's 3:12 in the morning, and a tow truck is lifting your car out of spot 14. (stakes + countdown; miniatyrens scen från bildruta 0; klocktid + plats inom 3 s)",
+  "B": "Your car payment is 486 dollars, and you've missed two. Tonight, someone comes for it. (stakes – men inget att se förrän bärgaren kommer; används som scen 17)",
+  "C": "In many states, your lender can take your car the day you default, and nobody has to call you first. (contradiction – abstrakt, blir ett kort; kommer som real-kort ~0:37)",
+  "val": "A – händelsen syns från bildruta 0, belopp ($972) inom 8 s, löftet ~16 s; gåtan ~21 s; C blir första regeln ~37 s."
+ },
+ "standard_check": {
+  "miniatyr": "FORMAT_BLUEPRINT DAC: 'LEVEL 1' vit + gul undertitel '3:12 AM', halvrealistisk man ≈60 % höjd i höger tredjedel, 3 ord; hotet (bärgaren med bilen) störst; ljus mot mörk bakgrund; B/C andra bilder. Texten upprepar inte titeln (titeln säger 'repossessed', bilden visar tiden).",
+  "krok": "du-form från första meningen; händelsen syns i bildruta 0; ingen presentation de första 12 s; löftet i klartext ~16 s; gåtan ~21 s; första verkliga regeln (FTC) ~37 s, note_card ~16 s.",
+  "nivåer": "10 nivåer + slut: The empty spot, The line they can't cross, The list, The yard, The waiting, The envelope, Ten more days, The auction, The other half, The postmark, What it cost – varje nivå: första ögonblick → svårast → verklig regel → insidersanning → känsloslag.",
+  "motiv": "parkeringsruta 14 och Marisols replik ('Spot fourteen's empty' → 'still empty' → 'full'), kalendern med röda kryss som börjar på noll (0:32, nivå 5, nivå 10 där gåtan löses), citrondoften (nivå 4, auktionen, slutet), klockan 03:12 (början och slutet).",
+  "slut": "gåtan löst (poststämpeln 6 maj = dag 64 > 60 dagar → kravet på $6 050 hänger på varslet), men 7 år i kreditupplysningen och bilen är borta; cykeln: nya grannen Kai med ny pickup, bärgaren saktar in 03:12 och rullar vidare, lappen 'Count the days. Keep the envelope.'; fråga till tittaren.",
+  "källor": "7 källor i beskrivningen; källrad på varje real/label-kort.",
+  "miljöer": "apt_lot_night, apt_lot_day, apartment, bus_stop, apt_door, repo_yard, car_interior, client_home, apt_mailbox, library, auction_lot, self_help_center, court_hall",
+  "tittartid": "första 30 s: 6 helbildsscener på parkeringen/i köket (alla med walk_to), ingen medium/närbild, byte var ~4–6 s; första note_card ~16 s, första real-kort ~37 s.",
+  "innehall": {
+   "snittord_per_say": 21.7,
+   "say_under_6_ord": 9,
+   "say_under_6_ord_kommentar": "bara nivåkortens repliker ('Level four. The yard.') – under 1 per minut",
+   "faktaskyltar": 69,
+   "verkliga_regelkort_real": 19,
+   "storsta_lucka_s": 23.6,
+   "kommentar": "Beräknat med granskning.py:s tempo (2,6 ord/s + 0,45 s). Faktaskylt = real/label/board/daycard eller note_card. Längd ≈14.2 min, 2109 ord, 97 scener."
+  }
+ },
+ "notes": {
+  "påhittat": "alla personer (du, Marisol, brorsonen, Mr. Okafor, Benny, Courtney, auktionsutroparen, budgivaren, Dolores på självhjälpscentret, Kai), långivaren 'Mesa Auto Finance', bärgningsfirman 'Delta Line Recovery', beloppen ($486/mån, $972, $11 460, $312, $1 944, $1 120, $300, $1 420, $5 900, $490, $6 050, $3 100, 19 betalningar = $9 234), timmarna 38 → 22, datumen (3 mars, 6 maj), lot 117, 40 sekunder, att fallet avskrivs.",
+  "uträkningar": "2 × $486 = $972; 4 × $486 = $1 944; $1 120 + $300 = $1 420; 15 + 10 = 25 dagar; $11 460 + $490 − $5 900 = $6 050; 19 × $486 = $9 234; 3 mars (dag 0) → 6 maj = 28 + 30 + 6 = 64 dagar (> 60 → 'four days late').",
+  "osäkert": "Civil Code 2983.2 säger att köparen är ansvarig för en deficiency 'only if the notice prescribed by this section is given within 60 days of repossession' – manuset återger det och visar ett påhittat utfall (långivaren drar tillbaka stämningen); det påstås aldrig att varje försenat varsel leder dit. Om 'given' räknas från poststämpeln (utskick) är en tolkning i berättelsen – källan säger 'given', och notisen kan skickas med post. Att polisen redan har en anmälan om bärgningen sägs bara som berättelse (ingen tidsfrist anges – BSIS-guidens '1 hour' kommer från ett utkast och användes inte). Nolo-regeln 'once every 12 months, twice max' citeras från Nolo, inte direkt ur 2983.3. 'L.A. County' är en länsguide – berättelsens stad nämns inte. Specifikation 1 år / 45 dagar enligt DCBA-sidan.",
+  "motor": "Nya bakgrunder (fallback inom parentes): apt_lot_night – parkering vid flerfamiljshus på natten med numrerade rutor (ruta 14 målad), gatlykta, trappa upp till lägenheterna, ljust nog (gatlykta + bärgarens gula blinkljus) – MÅSTE finnas: scen 1–6 + miniatyr A (fallback city_street natt); apt_lot_day – samma parkering i dagsljus; apt_door – lägenhetsdörr i loftgång (fallback front_door); apt_mailbox – brevlådor i entrén med lucka 14B (fallback mailroom från dac-24); repo_yard – bärgningsdepå med kedjestängsel, lucka med ringklocka, bilar i rader (fallback collector_office); car_interior (finns från dac-25, annars bank); client_home – äldre mans vardagsrum (fallback apartment); library – bibliotek med skanner (fallback self_help_center); auction_lot – bilauktion under plåttak med lotnummer på rutorna (fallback city_street); self_help_center (dac-24), court_hall, bus_stop, apartment finns. Rekvisita: tow_truck (car, lift true/false, gula blinkljus), parking_spot (text '14', empty), car (text, color), car_seat, fence, sign (text med '|'), wall_calendar (dac-27), envelope (dac-27), letter/phone/jar/scanner/mailbox/bus. hero holding: keys/phone/letter/bag; outfit pajamas (luvtröja + pyjamasbyxor + strumpor) i scen 1–12. Bifigurer: Marisol (orange, grå knut), Mr. Okafor (brun, grått hår, glasögon), Benny (navy, keps), Dolores (teal, långt hår, glasögon), budgivare (grå luvtröja), Kai (grön). sfx: engine (diesel), paper, click. 10 nivåkort som daycard. Teckenkontroll: inga pilar eller specialtecken i bildtext (pilen skrevs som 'TO'). Inga Shorts för DAC.",
+  "humanizer": "humanizer:humanizer-reglerna tillämpade på alla say 29/11: inga tankstreck, inga 'Here's the thing'/'Let's dive in', inga tretal av adjektiv, inga 'not X but Y'-aforismer, konkreta detaljer i stället för abstrakta omdömen; siffror, källor och fakta oförändrade.",
+  "research": "29/11: web-fetch-underagent mot sidor som WebSearch returnerade (alla HTTP 200): codes.findlaw.com (Civil Code 2983.2, gällande 1 jan 2026; B&P 7507.10), california.public.law (B&P 7507.9, verifierad 23/11 2026), consumer.ftc.gov (Vehicle Repossession, ändrad 14/7 2026), consumerfinance.gov (granskad 29/10 2026), nolo.com, dcba.lacounty.gov, bsis.ca.gov (repo_guide_draft – bara som kontroll, inte citerad). Inget belopp eller tidsgräns i en real/label-ruta kommer från annat än dessa sidor. Suggestqueries och direkta paragraf-URL:er nekades först (permission ej besvarad).",
+  "spärrar": "29/11: originalitet.py GODKÄNT mot dac-21/24/25/26/27 (fraser ≤ 0,2 %, titel ≤ 0,69, upplägg ≤ 0,27, slut ≤ 0,14). granskning.py GODKÄNT utom thumb.jamfor_ark (chk/jamfor-dac-2026-11-29.png – skapas vid rendering; varning 10 nivåkort). monetisering.py GODKÄNT (varning 49 % scene). B4: största lucka mellan faktaskyltar 23,6 s, inga meningar > 25 ord, första bilden = miniatyrens scen, 6 scener första 30 s, alla wide med walk_to.",
+  "publicering": "Reserv för DAC:s nästa L3 EFTER rad 86 (IRS-brevet tar 2/12 00:30 enligt kö.md). Driften sätter radnummer och lucka (KÖ_ÄNDRING_2026-11-29_DAC.md).",
+  "render_kontroll": "(a) Mätrad-mallen (TITTARTID_REGLER SATSNINGSTILLÄGG p. 2) ifylld i PUBLICERAT före uppladdning, ljushet i /255; (b) gäller LS/STE – för DAC mäts ljushet och hjälte ändå: nattscenerna apt_lot_night (scen 1–6, 87–88) provmäts 3 s före hel rendering, mål ≥ 110/255 (gatlykta + bärgarljus), annars höj ljuset; (c) teckenkontroll 7.8 före rendering – manuset är skrivet utan pilar/≤/≥, antal ersatta i Mätraden; (d) gäller QM; (e) disclaimern finns kvar i den uppladdade beskrivningen (meta.json kapar vid 4 900 tecken); (f) inga Shorts för DAC; (g) SATSNING-raden; (h) p. 6: inget fält tomt i Mätraden ('ej mätt: skäl'), all text i seo.*/headline på engelska (gjort i manuset), jamfor.py på riktigt mot jamfor_mot → chk/jamfor-dac-2026-11-29.png, D0/C3 mot riktiga sökningen; kör originalitet.py + monetisering.py igen mot dac-20/21/24/25/26/27 i full form."
+ }
+}

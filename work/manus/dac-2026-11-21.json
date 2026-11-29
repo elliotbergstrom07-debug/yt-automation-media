@@ -1,0 +1,2595 @@
+{
+ "channel": "Day After Court",
+ "title": "What Happens If You Get Sued After an Uninsured Crash?",
+ "standard": "DAC_STANDARD",
+ "style": "qm",
+ "look": "stickman_day",
+ "voice": "am_michael",
+ "speed": 0.97,
+ "lang": "en-us",
+ "music": "calm",
+ "music_level": 0.06,
+ "beats": [
+  {
+   "t": "0:00",
+   "typ": "hot",
+   "text": "krocken vid rött ljus – bilen inne i minivanen"
+  },
+  {
+   "t": "0:04",
+   "typ": "hot",
+   "text": "försäkringen död i 9 dagar"
+  },
+  {
+   "t": "0:09",
+   "typ": "hot",
+   "text": "ånga, varningsblinkers"
+  },
+  {
+   "t": "0:13",
+   "typ": "gåta",
+   "text": "mejlet du svepte bort"
+  },
+  {
+   "t": "0:20",
+   "typ": "hot",
+   "text": "kvinnan i sjukhuskläder håller sig om nacken"
+  },
+  {
+   "t": "0:25",
+   "typ": "gåta",
+   "text": "löfte: varför hon väntade 723 dagar"
+  },
+  {
+   "t": "0:30",
+   "typ": "hot",
+   "text": "löfte: hela notan"
+  },
+  {
+   "t": "0:44",
+   "typ": "vändning",
+   "text": "försäkringen avslutad 3 nov – kortet hade gått ut"
+  },
+  {
+   "t": "0:50",
+   "typ": "hot",
+   "text": "ingen täckning alls"
+  },
+  {
+   "t": "0:56",
+   "typ": "människor",
+   "text": "Lorna, hemsjukvårdare, tredje patienten"
+  },
+  {
+   "t": "1:11",
+   "typ": "hot",
+   "text": "polis tillkallad – 500 dollar"
+  },
+  {
+   "t": "1:28",
+   "typ": "hot",
+   "text": "polisen vill se försäkringsbeviset"
+  },
+  {
+   "t": "1:45",
+   "typ": "vändning",
+   "text": "lagkravet: 10 000 + 10 000"
+  },
+  {
+   "t": "2:00",
+   "typ": "vändning",
+   "text": "'min nacke gör ont' ändrar rapporten"
+  },
+  {
+   "t": "2:18",
+   "typ": "människor",
+   "text": "bärgaren Ray"
+  },
+  {
+   "t": "2:28",
+   "typ": "gåta",
+   "text": "Rays replik"
+  },
+  {
+   "t": "2:36",
+   "typ": "gåta",
+   "text": "Lorna skriver upp skylten – säger bara 'take care'"
+  },
+  {
+   "t": "2:52",
+   "typ": "hot",
+   "text": "dag 1 – bärgningsgården"
+  },
+  {
+   "t": "3:14",
+   "typ": "hot",
+   "text": "verkstaden: 1 800 dollar – allt på dig"
+  },
+  {
+   "t": "3:22",
+   "typ": "humor",
+   "text": "samma doftgran i taxin"
+  },
+  {
+   "t": "3:30",
+   "typ": "vändning",
+   "text": "tre mejl: nekad, uppdatera, avslutad"
+  },
+  {
+   "t": "3:43",
+   "typ": "hot",
+   "text": "ny försäkring gäller inte bakåt"
+  },
+  {
+   "t": "3:50",
+   "typ": "människor",
+   "text": "systern Tash"
+  },
+  {
+   "t": "4:05",
+   "typ": "hot",
+   "text": "dag 30 – brevet"
+  },
+  {
+   "t": "4:15",
+   "typ": "hot",
+   "text": "körkort OCH registrering stängs av"
+  },
+  {
+   "t": "4:29",
+   "typ": "vändning",
+   "text": "skadan ger ett andra lager regler"
+  },
+  {
+   "t": "4:47",
+   "typ": "lösning",
+   "text": "två vägar ut: release eller deposition"
+  },
+  {
+   "t": "5:06",
+   "typ": "hot",
+   "text": "640 dollar på kontot"
+  },
+  {
+   "t": "5:21",
+   "typ": "vändning",
+   "text": "dag 31 – bussen"
+  },
+  {
+   "t": "5:22",
+   "typ": "hot",
+   "text": "14 miles, 1 h 50 min"
+  },
+  {
+   "t": "5:40",
+   "typ": "vändning",
+   "text": "inget arbetstillstånd – upp till 3 år"
+  },
+  {
+   "t": "5:56",
+   "typ": "humor",
+   "text": "Ray tutar från bärgningsbilen"
+  },
+  {
+   "t": "6:04",
+   "typ": "hot",
+   "text": "340 dollar i månaden bara för att ta sig till jobbet"
+  },
+  {
+   "t": "6:15",
+   "typ": "hot",
+   "text": "dag 60 – vägen tillbaka"
+  },
+  {
+   "t": "6:17",
+   "typ": "människor",
+   "text": "Tash lånar ut 900"
+  },
+  {
+   "t": "6:39",
+   "typ": "vändning",
+   "text": "listan från expediten"
+  },
+  {
+   "t": "6:48",
+   "typ": "hot",
+   "text": "10/20/10 + SR-22 i tre år"
+  },
+  {
+   "t": "7:07",
+   "typ": "vändning",
+   "text": "försäkringen löser inte skadan"
+  },
+  {
+   "t": "7:26",
+   "typ": "hot",
+   "text": "219 dollar i månaden, förut 142"
+  },
+  {
+   "t": "7:46",
+   "typ": "hot",
+   "text": "2 772 dollar extra"
+  },
+  {
+   "t": "7:54",
+   "typ": "gåta",
+   "text": "dag 200 – tystnaden"
+  },
+  {
+   "t": "7:55",
+   "typ": "gåta",
+   "text": "Lorna hör aldrig av sig"
+  },
+  {
+   "t": "8:08",
+   "typ": "människor",
+   "text": "du skriver till Lorna"
+  },
+  {
+   "t": "8:22",
+   "typ": "gåta",
+   "text": "Tash: 'take care' eller 'see you later'?"
+  },
+  {
+   "t": "8:30",
+   "typ": "vändning",
+   "text": "dag 365 – du kör igen"
+  },
+  {
+   "t": "8:38",
+   "typ": "callback",
+   "text": "doftgranen luktar ingenting"
+  },
+  {
+   "t": "8:46",
+   "typ": "gåta",
+   "text": "dag 500, 600, 700"
+  },
+  {
+   "t": "8:52",
+   "typ": "hot",
+   "text": "dag 723"
+  },
+  {
+   "t": "8:53",
+   "typ": "hot",
+   "text": "stämningsmannen knackar"
+  },
+  {
+   "t": "9:08",
+   "typ": "gåta",
+   "text": "723 av 730 dagar"
+  },
+  {
+   "t": "9:14",
+   "typ": "vändning",
+   "text": "preskription: 2 år – hon stämde med 7 dagar kvar"
+  },
+  {
+   "t": "9:23",
+   "typ": "gåta",
+   "text": "tystnaden var klockan"
+  },
+  {
+   "t": "9:30",
+   "typ": "hot",
+   "text": "11 900 dollar"
+  },
+  {
+   "t": "9:38",
+   "typ": "vändning",
+   "text": "för stort för small claims"
+  },
+  {
+   "t": "9:57",
+   "typ": "vändning",
+   "text": "din ursäkt är bilaga, sida 14"
+  },
+  {
+   "t": "10:15",
+   "typ": "hot",
+   "text": "dag 760 – domstolen"
+  },
+  {
+   "t": "10:24",
+   "typ": "människor",
+   "text": "Lorna i korridoren"
+  },
+  {
+   "t": "10:41",
+   "typ": "hot",
+   "text": "ingen strid om skulden"
+  },
+  {
+   "t": "10:58",
+   "typ": "hot",
+   "text": "dom: 11 900 dollar"
+  },
+  {
+   "t": "11:08",
+   "typ": "hot",
+   "text": "dag 790 – 30 dagar"
+  },
+  {
+   "t": "11:15",
+   "typ": "hot",
+   "text": "20 år eller tills domen är betald"
+  },
+  {
+   "t": "11:34",
+   "typ": "lösning",
+   "text": "avbetalningsavtalet"
+  },
+  {
+   "t": "11:45",
+   "typ": "gåta",
+   "text": "måste Lorna säga ja?"
+  },
+  {
+   "t": "11:52",
+   "typ": "vändning",
+   "text": "hon skriver på – 200 dollar i månaden"
+  },
+  {
+   "t": "12:02",
+   "typ": "vändning",
+   "text": "brevet från dag 200 var skälet"
+  },
+  {
+   "t": "12:12",
+   "typ": "hot",
+   "text": "60 betalningar, fem år"
+  },
+  {
+   "t": "12:16",
+   "typ": "vändning",
+   "text": "år 3 – SR-22 slut"
+  },
+  {
+   "t": "12:18",
+   "typ": "vändning",
+   "text": "premien sjunker – men aldrig tillbaka"
+  },
+  {
+   "t": "12:27",
+   "typ": "humor",
+   "text": "Tash sparar lappen"
+  },
+  {
+   "t": "12:45",
+   "typ": "hot",
+   "text": "hela notan"
+  },
+  {
+   "t": "12:57",
+   "typ": "gåta",
+   "text": "år 5 – betalning 60"
+  },
+  {
+   "t": "12:58",
+   "typ": "vändning",
+   "text": "ett kort från Lorna"
+  },
+  {
+   "t": "13:08",
+   "typ": "callback",
+   "text": "'Take care of yourself.' – nu betyder det något annat"
+  },
+  {
+   "t": "13:23",
+   "typ": "människor",
+   "text": "brorsonen Milo, 17, första bilen"
+  },
+  {
+   "t": "13:38",
+   "typ": "callback",
+   "text": "autopay + reservkort"
+  },
+  {
+   "t": "13:47",
+   "typ": "callback",
+   "text": "röda ljuset, minivanen, mejlet"
+  },
+  {
+   "t": "13:56",
+   "typ": "callback",
+   "text": "Ray kör förbi"
+  },
+  {
+   "t": "14:03",
+   "typ": "callback",
+   "text": "Rays replik – för en ny förare"
+  },
+  {
+   "t": "14:10",
+   "typ": "callback",
+   "text": "ny doftgran på hans spegel"
+  },
+  {
+   "t": "14:17",
+   "typ": "callback",
+   "text": "fråga till tittaren"
+  }
+ ],
+ "scenes": [
+  {
+   "say": "Red light, 5:41. Your front bumper is inside a white minivan.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.2,
+     "expr": "shock",
+     "arms": "head",
+     "walk_to": 0.34
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ]
+   },
+   "chapter": "Hour 1: The intersection",
+   "sfx": "crash"
+  },
+  {
+   "say": "Your car insurance has been dead for 9 days. Only you know it.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.34,
+     "expr": "worried",
+     "arms": "hold",
+     "walk_to": 0.28,
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     },
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "POLICY|CANCELED|NOV 3"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Steam pours out of your hood. The minivan's hazard lights blink on.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.28,
+     "expr": "shock",
+     "arms": "down",
+     "walk_to": 0.22
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your phone is on the floor mat, still lit up with an email you swiped away.",
+   "visual": {
+    "type": "label",
+    "big": "SWIPED AWAY",
+    "text": "an email you never opened",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "The minivan's door opens. A woman in blue scrubs climbs out, holding her neck.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.28,
+     "expr": "shock",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long",
+      "walk_to": 0.62
+     }
+    ]
+   }
+  },
+  {
+   "say": "By the end, you'll know why she waited 723 days to call you back.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.28,
+     "expr": "worried",
+     "arms": "down",
+     "walk_to": 0.36
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.66,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And what it costs, month by month, until you can legally drive again.",
+   "visual": {
+    "type": "label",
+    "big": "$11,900",
+    "text": "what this red light ends up costing",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Florida. A four lane road, a gas station on the corner, and a pine tree air freshener still swinging from your mirror.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     },
+     {
+      "type": "air_freshener",
+      "x": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "say": "You open the email. Your policy was canceled on November 3rd. The autopay card had expired.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "POLICY|CANCELED|NOV 3"
+     }
+    ]
+   },
+   "silence": true
+  },
+  {
+   "say": "Which means right now, at this red light, there is nothing behind you. No coverage at all.",
+   "visual": {
+    "type": "daycard",
+    "label": "HOUR 1",
+    "sub": "no coverage"
+   }
+  },
+  {
+   "say": "Her name is Lorna. She's a home health aide, on her way to her third patient of the day.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long",
+      "say": "I'm okay. I think."
+     }
+    ]
+   }
+  },
+  {
+   "say": "She says she's fine. Then she says her neck feels tight. Then she sits down on the curb.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.32,
+     "expr": "worried",
+     "arms": "down",
+     "walk_to": 0.42
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.7,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long",
+      "expr": "sad"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Someone at the gas station has already called 911. In Florida, a crash with at least 500 dollars in damage is one you report to police right away.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "$500",
+    "text": "damage that means you call police right away",
+    "source": "FLHSMV – Involved in a Crash (s. 316.065, F.S.)"
+   }
+  },
+  {
+   "say": "Your bumper alone will cost more than that. You can tell by the sound it made.",
+   "visual": {
+    "type": "closeup",
+    "location": "intersection",
+    "expr": "worried",
+    "look": -1,
+    "thought": "$$$",
+    "bad": true
+   }
+  },
+  {
+   "say": "A police car pulls in behind the minivan. The officer asks for license, registration, and proof of insurance.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "uniform",
+      "name": "Officer",
+      "walk_to": 0.66,
+      "say": "Insurance card?"
+     }
+    ],
+    "note_card": {
+     "text": "OFFICER ASKS: LICENSE · REGISTRATION · PROOF OF INSURANCE"
+    }
+   },
+   "sfx": "siren"
+  },
+  {
+   "say": "You hand over two of the three. The insurance card in your glove box has the right name, and a date that no longer means anything.",
+   "visual": {
+    "type": "closeup",
+    "location": "intersection",
+    "expr": "sad",
+    "look": -1,
+    "thought": "CARD",
+    "bad": true
+   }
+  },
+  {
+   "say": "Florida requires every registered car to carry at least 10,000 dollars of personal injury protection and 10,000 of property damage liability.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "$10K + $10K",
+    "text": "minimum PIP and property damage liability",
+    "source": "FLHSMV – Florida Insurance Requirements"
+   }
+  },
+  {
+   "say": "You had both, 9 days ago. Today you have a card in your hand and nothing behind it.",
+   "visual": {
+    "type": "label",
+    "big": "NOTHING",
+    "text": "behind the card in your hand",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Lorna tells the officer her neck hurts. That one sentence changes which report gets written.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.6,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long",
+      "say": "My neck..."
+     },
+     {
+      "x": 0.82,
+      "outfit": "uniform",
+      "name": "Officer"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When a crash involves an injury, or any complaint of pain, Florida law requires a long form crash report.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "LONG FORM",
+    "text": "required when anyone reports pain or injury",
+    "source": "s. 316.066(1)(a), Florida Statutes"
+   }
+  },
+  {
+   "say": "So the officer writes it all down. Who hit who. Who had insurance. Who didn't.",
+   "visual": {
+    "type": "label",
+    "big": "WHO DIDN'T",
+    "text": "the long form has a box for it",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Then a tow truck backs up to your car. The driver is a big guy named Ray with a sunburned neck and a toothpick.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.24,
+     "expr": "worried",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "orange",
+      "name": "Ray",
+      "hair": "short",
+      "cap": true,
+      "walk_to": 0.7
+     }
+    ]
+   }
+  },
+  {
+   "say": "He looks at your face, then at the minivan, and says it like a weather report. Everybody's insured until the day they aren't.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.26,
+     "expr": "doubt",
+     "arms": "down"
+    },
+    "shot": "medium",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": true,
+      "light": "red"
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.72,
+      "outfit": "orange",
+      "name": "Ray",
+      "hair": "short",
+      "cap": true,
+      "say": "Everybody's insured..."
+     }
+    ],
+    "note_card": {
+     "text": "FLORIDA MINIMUM: $10,000 PIP + $10,000 PROPERTY DAMAGE"
+    }
+   }
+  },
+  {
+   "say": "Lorna gets your name and your plate number on a napkin from the gas station. She doesn't yell. She just says, take care of yourself.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.66,
+      "outfit": "scrubs",
+      "name": "Lorna",
+      "hair": "long",
+      "say": "Take care of yourself."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then she gets in an ambulance she didn't ask for, and you watch it pull away.",
+   "visual": {
+    "type": "closeup",
+    "location": "intersection",
+    "expr": "sad",
+    "look": -1,
+    "thought": "SORRY",
+    "bad": true
+   }
+  },
+  {
+   "say": "Day 1. The tow yard.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 1",
+    "sub": "the tow yard"
+   },
+   "chapter": "Day 1: The tow yard"
+  },
+  {
+   "say": "Ray's yard is a gravel lot behind a chain link fence. Your car sits between a burned out pickup and a boat with no motor.",
+   "visual": {
+    "type": "scene",
+    "location": "tow_yard",
+    "shot": "wide"
+   }
+  },
+  {
+   "say": "To get the car out, you pay the tow and the storage. You also find out your front end is bent, and the radiator is cracked.",
+   "visual": {
+    "type": "label",
+    "big": "RADIATOR",
+    "text": "cracked, on top of the tow and storage",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "The body shop down the road quotes you 1,800 dollars. There's no insurance company to call, so the whole number is yours.",
+   "visual": {
+    "type": "scene",
+    "location": "body_shop",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "ESTIMATE",
+      "tag": "$1,800"
+     }
+    ],
+    "note_card": {
+     "text": "NO INSURER = THE WHOLE REPAIR BILL IS YOURS"
+    }
+   }
+  },
+  {
+   "say": "You leave the car there and take a rideshare home. 23 dollars. The driver has an air freshener just like yours.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "hold",
+     "walk_to": 0.42,
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "RIDE|$23.40"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That night you finally read the 3 emails your insurer sent before the cancellation. The card was declined. Then, update your payment. Then, canceled.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "DECLINED|UPDATE CARD|CANCELED"
+     }
+    ],
+    "note_card": {
+     "text": "3 EMAILS: CARD DECLINED, UPDATE PAYMENT, CANCELED"
+    }
+   }
+  },
+  {
+   "say": "You remember swiping each one. You remember thinking, later.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "sad",
+    "look": -1,
+    "thought": "LATER",
+    "bad": true
+   }
+  },
+  {
+   "say": "You call the insurer. A new policy starts tomorrow at midnight. It doesn't go backward. Nothing covers Tuesday.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "NEW POLICY|STARTS 12:00 AM|NOT RETROACTIVE"
+     }
+    ],
+    "note_card": {
+     "text": "A NEW POLICY NEVER COVERS THE DAY BEFORE IT STARTS"
+    }
+   }
+  },
+  {
+   "say": "Your sister Tash comes over with Thai food. She reads the police report number off your screen and puts her fork down.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "pink",
+      "name": "Tash",
+      "hair": "bun",
+      "say": "Oh no."
+     }
+    ]
+   }
+  },
+  {
+   "say": "She asks the question you've been avoiding. Did anyone get hurt? You say, she said her neck.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "sad",
+    "look": -1,
+    "thought": "HURT?",
+    "bad": true
+   }
+  },
+  {
+   "say": "Day 30. The letter.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 30",
+    "sub": "the letter"
+   },
+   "chapter": "Day 30: The letter"
+  },
+  {
+   "say": "The crash report reaches the state. A few weeks later, an envelope from the Florida highway safety department is in your mailbox.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.42,
+      "n": 1,
+      "stamp": "FLHSMV"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You open it at the kitchen counter. Your driver license and your registration are going to be suspended.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "SUSPENSION",
+      "tag": "LICENSE + PLATE"
+     }
+    ]
+   },
+   "sfx": "paper",
+   "silence": true
+  },
+  {
+   "say": "Florida law tells the department to suspend both the license and the registration when the required coverage isn't there.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "BOTH",
+    "text": "driver license and registration",
+    "source": "s. 324.0221(2), Florida Statutes"
+   }
+  },
+  {
+   "say": "Because someone said they were hurt, there's a second problem on top of the missing coverage. You had no bodily injury liability at all.",
+   "visual": {
+    "type": "label",
+    "big": "INJURY CRASH",
+    "text": "a second layer of rules",
+    "source": "FLHSMV – Involved in a Crash",
+    "bad": true
+   }
+  },
+  {
+   "say": "Under chapter 324, that suspension lands 30 days after the state gets notice of the crash, unless you deal with it first.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "30 DAYS",
+    "text": "from notice of the crash to suspension",
+    "source": "s. 324.051(2)(a), Florida Statutes"
+   }
+  },
+  {
+   "say": "Dealing with it means one of two things. Get a signed release from the people you hurt, or post a security deposit with the state.",
+   "visual": {
+    "type": "plan",
+    "title": "TWO WAYS OUT",
+    "items": [
+     {
+      "box": [
+       0.05,
+       0.25,
+       0.4,
+       0.5
+      ],
+      "label": "SIGNED RELEASE"
+     },
+     {
+      "box": [
+       0.55,
+       0.25,
+       0.4,
+       0.5
+      ],
+      "label": "SECURITY DEPOSIT",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "A release means Lorna signs a paper saying you're square. You don't know her last name. You have no idea what her neck has cost her.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "doubt",
+    "look": -1,
+    "thought": "RELEASE?",
+    "bad": true
+   }
+  },
+  {
+   "say": "A deposit means money you don't have. You have 640 dollars in checking and an 1,800 dollar car stuck at a body shop.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "medium",
+    "props": [
+     {
+      "type": "bank_app",
+      "x": 0.72,
+      "balance": "$640.12"
+     }
+    ],
+    "note_card": {
+     "text": "INJURY CRASH: SIGNED RELEASE OR SECURITY DEPOSIT"
+    }
+   }
+  },
+  {
+   "say": "You do neither, because you can't. On the date in the letter, it happens.",
+   "visual": {
+    "type": "label",
+    "big": "SUSPENDED",
+    "text": "license and plate, on the date in the letter",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Day 31. The bus.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 31",
+    "sub": "the bus"
+   },
+   "chapter": "Day 31: The bus"
+  },
+  {
+   "say": "Your job is 14 miles away. The bus gets you there in an hour and 50 minutes, with one transfer at a stop with no bench.",
+   "visual": {
+    "type": "scene",
+    "location": "bus_stop",
+    "shot": "wide"
+   }
+  },
+  {
+   "say": "You ask if there's a work permit, the kind people get after other suspensions. There isn't one for this.",
+   "visual": {
+    "type": "scene",
+    "location": "bus_stop",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "HARDSHIP|LICENSE?|NO"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The state says it plainly. For insurance suspensions there is no hardship license, and the privilege can be suspended for up to three years.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "UP TO 3 YEARS",
+    "text": "no hardship license for insurance suspensions",
+    "source": "FLHSMV – Florida Insurance Requirements"
+   }
+  },
+  {
+   "say": "Your boss moves you to the late shift so the bus schedule works. That's 2 dollars an hour less.",
+   "visual": {
+    "type": "label",
+    "big": "-$2 AN HOUR",
+    "text": "the price of the bus schedule",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "At the transfer stop, a tow truck rolls past. It's Ray. He honks twice and lifts the toothpick like a hat.",
+   "visual": {
+    "type": "scene",
+    "location": "bus_stop",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "orange",
+      "name": "Ray",
+      "hair": "short",
+      "cap": true,
+      "say": "*honk honk*"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You do the math on the bench that isn't there. Rideshare on the bad days, the bus on the rest. 340 dollars a month just to get to work.",
+   "visual": {
+    "type": "board",
+    "title": "GETTING TO WORK",
+    "lines": [
+     "bus pass: $60",
+     "rideshares, bad days: $280",
+     "late shift pay cut"
+    ],
+    "result": "$340 a month, no car"
+   }
+  },
+  {
+   "say": "Day 60. The way back.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 60",
+    "sub": "the way back"
+   },
+   "chapter": "Day 60: The way back"
+  },
+  {
+   "say": "Tash lends you 900 dollars. She writes it on a sticky note on your fridge, so neither of you forgets.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "pink",
+      "name": "Tash",
+      "hair": "bun",
+      "say": "$900. Sticky note."
+     }
+    ]
+   }
+  },
+  {
+   "say": "You get the car out of the body shop. It drives fine. You're just not allowed to drive it.",
+   "visual": {
+    "type": "label",
+    "big": "PARKED",
+    "text": "fixed, and not allowed to move",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Then you go to the driver license office. You take a number. B 117. They're on A 40.",
+   "visual": {
+    "type": "scene",
+    "location": "dmv_office",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "NOW SERVING|A 40|YOU: B 117"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The clerk reads your file out loud like a grocery list. To get back on the road after an injury crash, here's your list.",
+   "visual": {
+    "type": "scene",
+    "location": "dmv_office",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "teal",
+      "name": "Clerk",
+      "glasses": true,
+      "say": "Here's your list."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Buy bodily injury coverage of at least 10,000 per person, 20,000 per crash, and 10,000 for property, and keep an SR-22 filing on it for three years.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "10 / 20 / 10",
+    "text": "plus an SR-22 filing for 3 years",
+    "source": "FLHSMV – Involved in a Crash"
+   }
+  },
+  {
+   "say": "An SR-22 is a filing your insurer sends to the state to show you're covered. Three years of it, with no gaps.",
+   "visual": {
+    "type": "scene",
+    "location": "dmv_office",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "medium",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "SR-22",
+      "tag": "3 YEARS"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And you still need the release or the security deposit for Lorna's injury. The insurance alone doesn't fix that part.",
+   "visual": {
+    "type": "label",
+    "big": "STILL OPEN",
+    "text": "release or deposit for the injury",
+    "source": "FLHSMV – Involved in a Crash",
+    "bad": true
+   }
+  },
+  {
+   "say": "The lapse itself has a price too. Reinstating after a coverage suspension is 150 dollars the first time. 250 the second. 500 for each one after that within 3 years.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "$150",
+    "text": "first reinstatement ($250 second, $500 after)",
+    "source": "s. 324.0221(3), Florida Statutes"
+   }
+  },
+  {
+   "say": "You call around for quotes. With an SR-22 and a crash on your record, the cheapest one is 219 dollars a month. You used to pay 142.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "QUOTE|$219/mo|WAS $142"
+     }
+    ],
+    "note_card": {
+     "text": "SR-22 ON FILE FOR 3 YEARS"
+    }
+   }
+  },
+  {
+   "say": "You say yes before you can think about it. Then you sit there doing the multiplication anyway. 77 dollars more a month, for 3 years.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "sad",
+    "look": -1,
+    "thought": "x36",
+    "bad": true
+   }
+  },
+  {
+   "say": "That's 2,772 dollars, just for the SR-22 years, before anyone has asked you for a cent of Lorna's bills.",
+   "visual": {
+    "type": "label",
+    "big": "$2,772",
+    "text": "the extra premium over 3 years",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Day 200. The quiet.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 200",
+    "sub": "the quiet"
+   },
+   "chapter": "Day 200: The quiet"
+  },
+  {
+   "say": "Lorna never calls. No letter, no lawyer, no knock on the door.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.4,
+      "n": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "You still have the deposit problem, so you look her up. The police report has her full name. Lorna Pike.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "CRASH REPORT|DRIVER 2:|L. PIKE"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You write her a letter. You say you're sorry. You ask what her bills came to, and if you can make it right.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.7,
+      "n": 1,
+      "stamp": "TO: L. PIKE"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Weeks go by. Nothing comes back. You start to think she's let it go.",
+   "visual": {
+    "type": "label",
+    "big": "NO REPLY",
+    "text": "weeks, then months",
+    "source": null,
+    "bad": false
+   }
+  },
+  {
+   "say": "Tash doesn't think so. She says people who say take care of yourself usually mean it. Or they mean see you later.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "down"
+    },
+    "shot": "medium",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "pink",
+      "name": "Tash",
+      "hair": "bun",
+      "say": "See you later."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Day 365. You're driving again, legally, in a car with a slightly crooked bumper. Every red light makes your hands sweat.",
+   "visual": {
+    "type": "scene",
+    "location": "intersection",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "crash",
+      "x": 0.62,
+      "front": "sedan",
+      "rear": "minivan",
+      "dent": true,
+      "steam": false,
+      "light": "green"
+     },
+     {
+      "type": "air_freshener",
+      "x": 0.5
+     }
+    ],
+    "note_card": {
+     "text": "BACK ON THE ROAD: 10/20/10 BODILY INJURY COVERAGE"
+    }
+   }
+  },
+  {
+   "say": "The air freshener is still there. It smells like nothing now. You can't throw it out, and you can't explain why.",
+   "visual": {
+    "type": "closeup",
+    "location": "intersection",
+    "expr": "neutral",
+    "look": -1,
+    "thought": "PINE?",
+    "bad": false
+   }
+  },
+  {
+   "say": "Day 500. Day 600. Day 700. You stop checking the mailbox for her name.",
+   "visual": {
+    "type": "plan",
+    "title": "THE QUIET",
+    "items": [
+     {
+      "box": [
+       0.04,
+       0.3,
+       0.2,
+       0.4
+      ],
+      "label": "DAY 365"
+     },
+     {
+      "box": [
+       0.28,
+       0.3,
+       0.2,
+       0.4
+      ],
+      "label": "DAY 500"
+     },
+     {
+      "box": [
+       0.52,
+       0.3,
+       0.2,
+       0.4
+      ],
+      "label": "DAY 600"
+     },
+     {
+      "box": [
+       0.76,
+       0.3,
+       0.2,
+       0.4
+      ],
+      "label": "DAY 700",
+      "hot": true
+     }
+    ]
+   }
+  },
+  {
+   "say": "Day 723.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 723",
+    "sub": "the knock"
+   },
+   "chapter": "Day 723: The knock"
+  },
+  {
+   "say": "A Saturday morning. A man in a gray polo knocks, says your full name like a question, and hands you a stack of paper.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.78,
+      "outfit": "grey",
+      "name": "Process server",
+      "say": "You've been served."
+     }
+    ]
+   },
+   "sfx": "knock",
+   "silence": true
+  },
+  {
+   "say": "Lorna Pike versus you. Negligence. Medical bills, lost wages, and the repair to her minivan.",
+   "visual": {
+    "type": "label",
+    "big": "PIKE v. YOU",
+    "text": "negligence: bills, wages, the minivan",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "You count the days on your phone. The crash was 723 days ago. Two years is 730.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "doubt",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "CRASH: 723 DAYS|2 YEARS: 730"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In Florida, a lawsuit founded on negligence has to be filed within two years. That rule applies to crashes after March 24, 2023.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "2 YEARS",
+    "text": "to file a negligence lawsuit (causes after March 24, 2023)",
+    "source": "s. 95.11(4)(a), Florida Statutes"
+   }
+  },
+  {
+   "say": "She filed with 7 days to spare. All that quiet was the clock running while her treatment finished.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "shock",
+    "look": -1,
+    "thought": "7 DAYS",
+    "bad": true
+   }
+  },
+  {
+   "say": "The total in the complaint is 11,900 dollars. 3,100 for the emergency room. 2,400 for physical therapy. 6,400 for the minivan.",
+   "visual": {
+    "type": "board",
+    "title": "PIKE v. YOU",
+    "lines": [
+     "emergency room: $3,100",
+     "physical therapy: $2,400",
+     "minivan repair: $6,400"
+    ],
+    "result": "$11,900"
+   }
+  },
+  {
+   "say": "Florida small claims court handles cases up to 8,000 dollars. Hers is bigger, so it's a regular county court case, with a lawyer on her side.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "$8,000",
+    "text": "small claims limit since January 1, 2020",
+    "source": "The Florida Bar News – county and circuit court jurisdiction changes"
+   }
+  },
+  {
+   "say": "You call Tash. She comes over and reads the whole thing at your kitchen table, the way she once read the police report.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "pink",
+      "name": "Tash",
+      "hair": "bun",
+      "say": "Read it all."
+     }
+    ]
+   }
+  },
+  {
+   "say": "She finds your letter from day 200 in the exhibits. Her lawyer attached it. Your apology is now page 14.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "shock",
+    "look": -1,
+    "thought": "PAGE 14",
+    "bad": true
+   }
+  },
+  {
+   "say": "You call a legal aid office. They can't take your case, but they tell you one thing. Answer the complaint on time. Don't let it go by default.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "LEGAL AID|ANSWER|ON TIME"
+     }
+    ],
+    "note_card": {
+     "text": "ANSWER THE COMPLAINT ON TIME OR LOSE BY DEFAULT"
+    }
+   }
+  },
+  {
+   "say": "Day 760. The courthouse.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 760",
+    "sub": "the courthouse"
+   },
+   "chapter": "Day 760: The courthouse"
+  },
+  {
+   "say": "County court is on the fourth floor. The elevator smells like wet umbrellas. You get there 40 minutes early.",
+   "visual": {
+    "type": "scene",
+    "location": "court_hall",
+    "shot": "wide"
+   }
+  },
+  {
+   "say": "Lorna is already there, in regular clothes this time. She looks smaller than you remembered. She nods at you once.",
+   "visual": {
+    "type": "scene",
+    "location": "court_hall",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "down",
+     "walk_to": 0.4
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "green",
+      "name": "Lorna",
+      "hair": "long"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Her lawyer has the crash report, the medical bills, and the photos. You have your new insurance card, which doesn't cover anything from that day.",
+   "visual": {
+    "type": "scene",
+    "location": "courtroom",
+    "hero": {
+     "x": 0.4,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "card"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.8,
+      "outfit": "suit",
+      "name": "Her lawyer",
+      "hair": "short",
+      "say": "Exhibits A to F"
+     }
+    ],
+    "note_card": {
+     "text": "OVER $8,000 = COUNTY COURT, NOT SMALL CLAIMS"
+    }
+   }
+  },
+  {
+   "say": "Nobody really argues about fault. You hit a stopped van at a red light while looking at your phone.",
+   "visual": {
+    "type": "scene",
+    "location": "courtroom",
+    "hero": {
+     "x": 0.4,
+     "expr": "sad",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.5,
+      "outfit": "robe",
+      "name": "Judge",
+      "hair": "short"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The fight is about the number. Was 12 weeks of therapy too much for a sore neck? The judge goes through it line by line.",
+   "visual": {
+    "type": "label",
+    "big": "12 WEEKS",
+    "text": "of therapy, argued line by line",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Judgment for the plaintiff. 11,900 dollars, plus court costs.",
+   "visual": {
+    "type": "closeup",
+    "location": "courtroom",
+    "expr": "sad",
+    "look": -1,
+    "thought": "$11,900",
+    "bad": true
+   },
+   "silence": true
+  },
+  {
+   "say": "In the hallway, Lorna's lawyer hands you a card. Payment arrangements, if you need them. You do.",
+   "visual": {
+    "type": "scene",
+    "location": "court_hall",
+    "hero": {
+     "x": 0.3,
+     "expr": "worried",
+     "arms": "hold",
+     "holding": "card"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.78,
+      "outfit": "suit",
+      "name": "Her lawyer",
+      "hair": "short",
+      "say": "Payment plans?"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Day 790. Thirty more days.",
+   "visual": {
+    "type": "daycard",
+    "label": "DAY 790",
+    "sub": "thirty days"
+   },
+   "chapter": "Day 790: Thirty days"
+  },
+  {
+   "say": "In Florida, a crash judgment can reach your driver license too.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "FINAL JUDGMENT",
+      "tag": "$11,900"
+     }
+    ]
+   }
+  },
+  {
+   "say": "If a crash judgment stays unpaid for 30 days, the other side can send a certified copy to the state. Then your license is suspended for 20 years, or until the judgment is paid.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "20 YEARS",
+    "text": "or until the crash judgment is satisfied",
+    "source": "FLHSMV – Involved in a Crash"
+   }
+  },
+  {
+   "say": "Twenty years. You'd be 51. You fold the judgment in half and put it in a drawer.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "shock",
+    "look": -1,
+    "thought": "51",
+    "bad": true
+   }
+  },
+  {
+   "say": "There is one way to keep driving. The state has an agreement of repayment, a form where the other side agrees to let you pay in installments.",
+   "visual": {
+    "type": "real",
+    "head": "FLORIDA RULE",
+    "big": "HSMV 74036",
+    "text": "agreement of repayment, paid in installments",
+    "source": "FLHSMV – Involved in a Crash"
+   }
+  },
+  {
+   "say": "But Lorna has to agree to it. You think about your letter on page 14 and figure that's over.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "sad",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "HSMV 74036",
+      "tag": "NEEDS HER OK"
+     }
+    ],
+    "note_card": {
+     "text": "REPAYMENT PLAN: THE OTHER SIDE MUST AGREE"
+    }
+   }
+  },
+  {
+   "say": "Her lawyer calls on day 815. She'll sign. 200 dollars a month, starting on the 1st. Miss two, and she can take it back to court.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "shock",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "SHE'LL SIGN|$200/mo|FROM THE 1ST"
+     }
+    ],
+    "note_card": {
+     "text": "MISS 2 PAYMENTS = BACK TO COURT"
+    }
+   }
+  },
+  {
+   "say": "You ask him why. He says she read your letter on day 200. That's why she let you pay instead of taking your license for 20 years.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "doubt",
+    "look": -1,
+    "thought": "DAY 200",
+    "bad": false
+   }
+  },
+  {
+   "say": "11,900 at 200 a month is 60 payments. Five years.",
+   "visual": {
+    "type": "label",
+    "big": "60 PAYMENTS",
+    "text": "$200 a month, five years",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "Year 3. The SR-22 ends.",
+   "visual": {
+    "type": "daycard",
+    "label": "YEAR 3",
+    "sub": "the SR-22 ends"
+   },
+   "chapter": "Year 3: The SR-22 ends"
+  },
+  {
+   "say": "The insurance letter says your SR-22 period is complete. Your premium drops to 188 dollars. Still more than 142. It never really goes back.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "hold",
+     "holding": "letter"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "summons",
+      "x": 0.64,
+      "title": "SR-22",
+      "tag": "COMPLETE"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You pay Tash back the last of the 900. She takes the sticky note off the fridge and keeps it in her wallet. You don't ask why.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.76,
+      "outfit": "pink",
+      "name": "Tash",
+      "hair": "bun",
+      "say": "Keeping this."
+     }
+    ]
+   }
+  },
+  {
+   "say": "Every month, on the 1st, 200 dollars leaves your account with Lorna's case number in the memo line.",
+   "visual": {
+    "type": "label",
+    "big": "-$200",
+    "text": "memo line: her case number",
+    "source": null,
+    "bad": true
+   }
+  },
+  {
+   "say": "You add it up one night. The tow, the repair, the rides, the bus, the extra premium, the fees, the judgment. It's a lot of money for one look at a phone.",
+   "visual": {
+    "type": "board",
+    "title": "ONE RED LIGHT",
+    "lines": [
+     "repair: $1,800",
+     "getting to work: $340 a month",
+     "extra premium: $2,772",
+     "reinstatement: $150",
+     "judgment: $11,900 + costs"
+    ],
+    "result": "one expired card"
+   }
+  },
+  {
+   "say": "Year 5. Payment 60.",
+   "visual": {
+    "type": "daycard",
+    "label": "YEAR 5",
+    "sub": "payment 60"
+   },
+   "chapter": "Year 5: Payment 60"
+  },
+  {
+   "say": "The last payment goes out on a Monday. Three days later, a card comes in the mail. The handwriting is neat. It's from Lorna.",
+   "visual": {
+    "type": "scene",
+    "location": "apartment",
+    "shot": "wide",
+    "props": [
+     {
+      "type": "envelope",
+      "x": 0.42,
+      "n": 1,
+      "stamp": "FROM: L. PIKE"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Inside, two lines. My neck is fine now. Take care of yourself.",
+   "visual": {
+    "type": "closeup",
+    "location": "apartment",
+    "expr": "smirk",
+    "look": -1,
+    "thought": "TAKE CARE",
+    "bad": false
+   },
+   "silence": true
+  },
+  {
+   "say": "Five years ago those words scared you. This time you read them three times and put the card on the fridge where the sticky note used to be.",
+   "visual": {
+    "type": "label",
+    "big": "ON THE FRIDGE",
+    "text": "where the sticky note used to be",
+    "source": null,
+    "bad": false
+   }
+  },
+  {
+   "say": "That summer your nephew Milo turns 17 and buys his first car. 2,900 dollars, a hundred and sixty thousand miles.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.74,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short",
+      "say": "It's mine!"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He wants to drive it home right now. You make him sit in the driver's seat with his phone first.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "down",
+     "walk_to": 0.4
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.7,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short",
+      "say": "Right now?"
+     }
+    ],
+    "note_card": {
+     "text": "FLORIDA: PIP + PDL BEFORE YOU CAN REGISTER A CAR"
+    }
+   }
+  },
+  {
+   "say": "You set up his insurance autopay. Then you add a second card as a backup, and turn on every payment alert there is.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "hold",
+     "holding": "phone"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "phone",
+      "x": 0.72,
+      "text": "AUTOPAY: ON|BACKUP CARD: ON|ALERTS: ALL"
+     }
+    ],
+    "note_card": {
+     "text": "AUTOPAY + BACKUP CARD + PAYMENT ALERTS"
+    }
+   }
+  },
+  {
+   "say": "He asks why you're being weird about it. You tell him about a red light, a white minivan, and an email you swiped away.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "neutral",
+     "arms": "down"
+    },
+    "shot": "medium",
+    "friends": [
+     {
+      "x": 0.7,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short",
+      "say": "Why so weird?"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A tow truck goes by while you're talking. The driver is older now, grayer, same toothpick.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.84,
+      "outfit": "orange",
+      "name": "Ray",
+      "hair": "short",
+      "cap": true
+     },
+     {
+      "x": 0.62,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He slows down, looks at Milo's car, and calls out the window. Everybody's insured until the day they aren't.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "down"
+    },
+    "shot": "wide",
+    "friends": [
+     {
+      "x": 0.84,
+      "outfit": "orange",
+      "name": "Ray",
+      "hair": "short",
+      "cap": true,
+      "say": "Everybody's insured..."
+     },
+     {
+      "x": 0.62,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Milo laughs. He doesn't get it yet. You hang a new pine tree air freshener on his mirror anyway.",
+   "visual": {
+    "type": "scene",
+    "location": "city_street",
+    "hero": {
+     "x": 0.3,
+     "expr": "smirk",
+     "arms": "point"
+    },
+    "shot": "wide",
+    "props": [
+     {
+      "type": "air_freshener",
+      "x": 0.5
+     }
+    ],
+    "friends": [
+     {
+      "x": 0.7,
+      "outfit": "blue",
+      "name": "Milo",
+      "hair": "short"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Somewhere in your inbox right now, is there an email you swiped away and told yourself you'd read later? Tell us what it was.",
+   "visual": {
+    "type": "label",
+    "big": "LATER?",
+    "text": "what's the email you swiped away?",
+    "source": null,
+    "bad": false
+   }
+  }
+ ],
+ "seo": {
+  "title": "What Happens If You Get Sued After an Uninsured Crash?",
+  "title_b": "One Red Light, No Insurance: The Next 5 Years in Florida",
+  "hook": "Your insurance lapsed 9 days before you rear-ended a minivan at a red light. This is every step that follows in Florida, from the first hour to the last payment.",
+  "summary": "Your autopay card expired and your car insurance quietly canceled. Nine days later you rear-end a minivan at a red light in Florida, and the other driver says her neck hurts. This video follows every step in time order: the police report (a long-form report when anyone reports pain), Florida's minimum $10,000 PIP and $10,000 property damage liability, the suspension of both your driver license and your registration, why an injury crash adds a release-or-security-deposit requirement, no hardship license for insurance suspensions, getting back on the road with 10/20/10 bodily injury coverage and an SR-22 for three years, reinstatement fees, the two-year negligence deadline, why an $11,900 claim is too big for small claims court, and how an unpaid crash judgment can suspend a license for 20 years unless the other side signs a repayment agreement.\n\nEveryone in this story is made up, and so are the story's dollar amounts (repair, quotes, medical bills, payments). The rules and deadlines come from the Florida statutes and FLHSMV pages listed below. Real cases vary with the facts and the county.",
+  "disclaimer": "This video explains general Florida rules for education and entertainment. It is not legal advice. Insurance and crash rules differ by state and change over time. If you have been in a crash or received a suspension notice or a lawsuit, contact FLHSMV, a legal aid office or a licensed Florida attorney.",
+  "keywords": [
+   "car accident without insurance",
+   "crash with no insurance florida",
+   "what happens if you get in an accident without insurance",
+   "florida license suspension no insurance",
+   "sr-22 florida",
+   "florida pip pdl requirement",
+   "uninsured at fault accident",
+   "florida statute of limitations car accident",
+   "unpaid judgment license suspension florida",
+   "hsmv 74036",
+   "what happens after a car accident",
+   "insurance lapsed accident"
+  ],
+  "sources": [
+   {
+    "title": "FLHSMV – Florida Insurance Requirements (minimum $10,000 PIP + $10,000 PDL; suspension up to 3 years; no hardship license)",
+    "url": "https://flhsmv.gov/insurance/"
+   },
+   {
+    "title": "FLHSMV – Involved in a Crash (releases or security deposit; 10/20/10 + SR-22 for 3 years; unpaid judgment: 30 days, 20 years or until satisfied; HSMV 74036 repayment agreement; $500 damage → call police)",
+    "url": "https://flhsmv.gov/insurance/involved-in-a-crash"
+   },
+   {
+    "title": "Florida Statutes s. 324.0221 (suspension of license and registration; reinstatement fees $150/$250/$500)",
+    "url": "https://m.flsenate.gov/statutes/324.0221"
+   },
+   {
+    "title": "Florida Statutes ch. 324 (s. 324.051(2)(a): suspension 30 days after notice of the crash)",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2020/Chapter324/All"
+   },
+   {
+    "title": "Florida Statutes s. 316.066 (long-form crash report when injury or complaint of pain)",
+    "url": "https://m.flsenate.gov/statutes/316.066"
+   },
+   {
+    "title": "Florida Statutes s. 95.11(4)(a) (negligence: within two years; causes accruing after March 24, 2023)",
+    "url": "https://www.flsenate.gov/Laws/Statutes/2023/95.11"
+   },
+   {
+    "title": "The Florida Bar News – County and circuit court jurisdiction changes (small claims up to $8,000 from Jan 1, 2020)",
+    "url": "https://www.floridabar.org/the-florida-bar-news/county-and-circuit-court-jurisdiction-changes-to-begin-in-january/"
+   }
+  ],
+  "question": "Is there an email in your inbox right now that you swiped away and told yourself you'd read later?",
+  "hashtags": [
+   "#carinsurance",
+   "#lawexplained",
+   "#florida"
+  ],
+  "playlist": "What Happens After You…",
+  "chapters_note": "kapitel = 'chapter'-fälten (Hour 1, Day 1, Day 30, Day 31, Day 60, Day 200, Day 723, Day 760, Day 790, Year 3, Year 5)",
+  "title_old": "What Happens After You Crash With No Insurance?",
+  "sokfras": "what happens if you get sued",
+  "sokfras_kalla": "TREND_2026-11-22.md, Day After Court, YouTubes sökförslag (Action niche-trends 22 nov 03:05 UTC): 'what happens if you get sued'. Egen hämtning av sökförslag 22 nov ~15:20 nekades (WebFetch-behörighet) – frasen tagen ur trendfilen. Titeln stämmer med handlingen: Lorna stämmer på dag 723 av 730."
+ },
+ "thumb": {
+  "kind": "dac3",
+  "klickfraga": "Din försäkring dog för 9 dagar sedan utan att du märkte det – och nu sitter din bil inne i en minivan vid rött ljus. Vad händer med dig, steg för steg?",
+  "hot_i_bild": "Krocken själv: framändan på din bil intryckt i minivanens bakdel, ånga ur motorhuven, rött trafikljus ovanför (≈50 % av bilden). I förgrunden en jättelik telefon i hjältens hand med 'POLICY CANCELED' på skärmen.",
+  "skiljer_sig": "Förra DAC (1Iz3pWUWcqI, vräkningen): lågvinkel mot en jättedörr med orange lapp i kall blå skymning, liten figur nedtill. Nu: ljust eftermiddagsljus i en korsning, sedd snett ovanifrån, hotet är ett fordon och en skärm (inte en dörr/lapp), varm/mättad färg (rött ljus, vit minivan, gul ånga mot blå himmel), texten sitter på telefonen.",
+  "jamfor_ark": "chk/jamfor-dac-2026-11-21.png",
+  "jamfor_mot": [
+   "DqyGPrK3LGQ (Baldy POV, Every Pilot Rank)",
+   "DAC DUI Arrest (vår bästa, 3,4 % CTR)",
+   "1Iz3pWUWcqI (vår förra DAC)"
+  ],
+  "forsta_scen_matchar": "Scen 1 (0–3 s) är miniatyr A i rörelse: samma korsning (intersection), samma krock (crash-rekvisitan: sedan inne i vit minivan, ånga, rött ljus), hjälten kliver ur i helbild; scen 3–4 visar telefonen och mejlet – hotet syns från bildruta 0.",
+  "variants": [
+   {
+    "id": "A",
+    "layout": "snett ovanifrån, krocken störst, telefon i förgrunden",
+    "text": "CANCELED 9 DAYS AGO (på telefonskärmen)",
+    "label": "$11,900",
+    "scene": "hjälten (grå luvtröja) står bredvid sin intryckta sedan som sitter inne i en vit minivans bakdel, ånga, rött trafikljus; i förgrunden hans hand med en jättetelefon där skärmen visar POLICY CANCELED; ljus eftermiddag, bensinmack i bakgrunden"
+   },
+   {
+    "id": "B",
+    "layout": "split vänster/höger",
+    "text": "DAY 0 | DAY 723",
+    "label": null,
+    "scene": "ANNAN bild: vänster = krocken vid rött ljus (liten), höger = samma hjälte i sin dörröppning som får en tjock bunt papper av en man i grå piké; Lorna syns inte"
+   },
+   {
+    "id": "C",
+    "layout": "närbild på hotet, hjälten liten",
+    "text": "20 YEARS?",
+    "label": null,
+    "scene": "ANNAN bild: ett jättelikt körkort klippt på mitten i förgrunden, hjälten liten vid en busshållplats utan bänk i bakgrunden, buss som kör förbi (DAC får ha fråga)"
+   }
+  ]
+ },
+ "forbattring": {
+  "forra_videon": "Your Rent Is Late. In 21 Days, Your Stuff Is Outside (1Iz3pWUWcqI, 15:22, publicerad 20 nov ~20:50): för ny för siffror. KANALANALYS 21 nov: DAC:s enda video med spridning är DUI Arrest (379 exp, 3,4 % CTR, 4:58 snitt); jurykallelsen och depositionen 0 % CTR.",
+  "problem": "Vräkningsvideon följde 'Every Level'-mallen med 10 nivåkort och 'LEVEL N' – formatet utan bevis på kanalen. Ämnena 0 %-videorna hade (jury, deposition) är saker få råkar ut för. Titeln var en påståendemening, inte det folk söker.",
+  "andring": "Följer TITTARTID_REGLER FORMATORDER 21 nov, raden Day After Court: DUI-formatet – en vanlig händelse (krock utan giltig försäkring efter ett utgånget autopay-kort), steg för steg i tidsordning från första timmen (Hour 1 → Day 1 → 30 → 31 → 60 → 200 → 723 → 760 → 790 → Year 3 → Year 5), verkliga frister/avgifter med källa på varje regelkort. Sökbar frågetitel 'What Happens After You…?' (MINIATYR_REGLER 2b.4). Kapitelkort heter tid (HOUR 1/DAY 30) i stället för LEVEL. Ljus dagsmiljö i öppningen (2b.1). Gåtan (Lornas tystnad) betalas av en verklig regel (2 års preskription) i stället för av en bifigurs bakgrund.",
+  "forvantat": "CTR ≥ 3,4 % (DUI-nivån), ≥ 50 % kvar vid 0:30, snittvisning ≥ 5:00; fler exponeringar via sökfrasen 'accident without insurance'.",
+  "referens": "Egen bästa: DAC DUI Arrest (379 exp, 3,4 % CTR, 4:58 snitt – KANALANALYS_2026-11-21) i DUI-formatet + DAC_STANDARD-referensen Your Life as Every Pilot Rank (Baldy POV, DqyGPrK3LGQ, 391 656 visningar, 23:46). Transkript kunde inte hämtas i dag: vidIQ 0 krediter (återställs 23 nov), ingen Chrome i molnkörningen (youtube-transcriber kräver den). Krokstruktur 0/5/10/20/30 s från DAC_STANDARD avsnitt 2 (läst 17 nov): 0 s nivån sägs direkt ('Level one, the student pilot'), ~5 s sinnesdetaljer (lördagsmorgon, blekt matta, loggböcker), ~10 s varuautomaten och takfläkten, ~20 s 'You are 19 or 35 or 52 – everyone starts here', ~30 s insatsen (kreditkortet, 'the first of many payments'). Webbsök 21 nov: frågan 'what happens if you get in an accident without insurance' besvaras av artiklar (Insurify, Bankrate, Nolo, Forbes m.fl.), ingen YouTube-berättelse med titeln 'What Happens After You Crash With No Insurance' hittades.",
+  "vi_slår_den_med": "Hotet syns i första bilden (Baldy börjar lugnt i en lobby), en verklig tidslinje på 5 år med Florida-paragrafer på varje kort (316.066, 324.0221, 324.051, 95.11, HSMV 74036), en gåta som löses av lagen själv (Lorna stämmer på dag 723 av 730), och ett tema alla har upplevt (ett mejl man svepte bort) som blir slutfrågan.",
+  "trend": {
+   "fras": "what happens if you get sued",
+   "kalla": "automation/TREND_2026-11-22.md (Day After Court: sökförslag 'what happens if you get sued', 'what happens when you get sued')",
+   "trendvideo": "Trendformatet 'Your Life at Every Level of …' (t.ex. Life in Levels 'Your Life at Every Level of Living in an RV Park for $650 a Month', 590 903 visningar, månad) – DUI-mallen behålls enligt TRENDORDER 5",
+   "andrat": "Titeln ändrad i rendering A 22 nov från 'What Happens After You Crash With No Insurance?' så att den innehåller sökförslagsfrasen; ny titel: 'What Happens If You Get Sued After an Uninsured Crash?' (54 tecken); innehållet oförändrat."
+  }
+ },
+ "experiment": {
+  "variable": "DUI-formatet (vanlig händelse, tidsordning) + sökbar frågetitel i stället för Every Level",
+  "metric": "CTR, 0:30-andel, snittvisning, sökexponeringar",
+  "decide_at": "48 h + jämförelse mot DUI Arrest och 1Iz3pWUWcqI"
+ },
+ "hooks_kandidater": {
+  "A_vald": "Red light. 5:41 on a Tuesday. Your front bumper is inside a white minivan. (bild = miniatyren direkt, insats + specifika siffror, funkar utan ljud; mekanism: stakes + specificity)",
+  "B": "Your car insurance canceled itself 9 days ago. You find out at a red light. (curiosity gap – men första bilden blir en telefon, inte krocken)",
+  "C": "One look at your phone at a red light costs 11,900 dollars and 5 years. (stakes – avslöjar slutsumman direkt och tar bort spänningen)",
+  "val": "A – första bilden = miniatyren, hotet syns från bildruta 0, och mejlet (B:s gåta) läggs in som scen 4 i stället (TITTARTID_REGLER 1)"
+ },
+ "standard_check": {
+  "miniatyr": "DAC_STANDARD 6 + MINIATYR_REGLER 2/2b: hotet (krocken + telefonen med POLICY CANCELED) störst, hjälten i helfigur, ljus mättad dag, siffra '$11,900' som etikett; B split DAY 0 | DAY 723 (annan bild), C '20 YEARS?' fråga (annan bild)",
+  "krok": "situationen direkt (rött ljus 5:41, bilen inne i minivanen), sinnesdetaljer (ånga, varningsblinkers, telefonen på golvmattan, doftgranen), insats med siffra (9 dagar, $11,900, 723 dagar), insidersanning (nytt försäkringsbrev gäller inte bakåt, smärta = long form), gåta (varför väntade hon 723 dagar), slutlöfte före 0:20",
+  "nivåer": "11 tidskapitel (Hour 1 → Year 5) i stället för 10 nivåer; varje kapitel: första ögonblick → svåraste → verklig regel med källa (FLORIDA RULE-kort) → insidersanning → känsloslag → övergång",
+  "motiv": "doftgranen i backspegeln (0:20, dag 365, slutet på Milos spegel) + Rays replik 'Everybody's insured until the day they aren't' (timme 1, dag 31 tutet, slutet) + 'Take care of yourself' (timme 1, dag 200, år 5) + mejlet du svepte bort (0:10, dag 1, slutfrågan)",
+  "slut": "cykeln: brorsonen Milo, 17, köper sin första bil – du ställer in autopay + reservkort, Ray kör förbi och säger samma replik, ny doftgran; fäst fråga till tittaren",
+  "källor": "7 källor i beskrivningen (FLHSMV ×2, F.S. 324.0221, 324.051, 316.066, 95.11, Florida Bar News); källrad på varje regelkort",
+  "miljöer": "intersection (ny), tow_yard (ny), body_shop (ny), bus_stop (ny), dmv_office, apartment, city_street, court_hall, courtroom – tom miljö först i Hour 1, Day 1, Day 30, Day 31, Day 200, Day 760, Day 790, Year 5",
+  "tittartid": "första 30 s bara helbild/kort (ingen medium, ingen närbild), ingen presentation de första 12 s, byte var ~4–5 s, slutlöfte vid ~0:16 (723 dagar + hela notan)",
+  "innehall": {
+   "snittord_per_say": 19.1,
+   "say_under_6_ord": 10,
+   "faktaskyltar": 60,
+   "storsta_lucka_s": 42.6,
+   "kommentar": "Uppskattat i rendering A 22 nov (≈153 ord/min + 0,6 s per scen). Faktaskylt = label/board/real/daycard/plan eller note_card. 12 note_card-infällningar tillagda i rendering A (bara regler/belopp som redan sägs i videon) för att täppa luckor > 30 s. Kvarvarande lucka 42 s = epilogen (Milo, scen 113–116), avsiktligt utan ny regel."
+  }
+ },
+ "notes": {
+  "påhittat": "alla personer (du, Lorna Pike, Ray, Tash, Milo, polisen, expediten, domaren, advokaten, stämningsmannen), klockslag 5:41, 9 dagar, alla belopp i berättelsen ($1,800 reparation, $23,40 taxi, $640 saldo, $340/mån, $900 lån, premier $142/$219/$188, $11,900 = 3,100 + 2,400 + 6,400, $200/mån), 14 miles, 1 h 50 min, dag 200/723/760/790/815, 12 veckors terapi",
+  "uträkningar": "$219 − $142 = $77 × 36 = $2,772; $11,900 / $200 = 59,5 → 60 betalningar ≈ 5 år; 2 år = 730 dagar, 730 − 723 = 7",
+  "osäkert": "s. 324.051(2)(a) (30 dagar efter notis om krocken) är läst i 2020 års lagtext – 2026 års version av 324.051 lästes inte. '20 years or until satisfied' och HSMV 74036 står på FLHSMV:s sida 'Involved in a Crash' (inte verifierat mot 324.131-texten). 'Legal aid kan inte ta målet men säger: svara i tid' är berättelse, inte en regel. Small claims-gränsen $8,000 kommer från Florida Bar News (dec 2019, gäller från 1 jan 2020) – senare ändringar kontrollerades inte. Avgiften $150/$250/$500 enligt 324.0221(3) gäller själva försäkringsavstängningen; för avstängningen efter en skadekrock anger FLHSMV $15 – videon nämner bara $150-avgiften för 'the lapse itself'.",
+  "motor": "Nytt att bygga i huvudchatten (fallback inom parentes): platsen 'intersection' – fyrfilig väg i Florida, bensinmack i hörnet, trafikljus (rött/grönt), palmer, ljus eftermiddag – MÅSTE finnas för scen 1 och miniatyren (fallback city_street – fel bild, bygg den); rekvisitan 'crash' (sedan med intryckt front inne i en vit minivans bakdel, ånga, varningsblinkers, fält light: red|green, steam) – MÅSTE finnas (fallback: inget); rekvisitan 'air_freshener' (grön doftgran som gungar i en backspegel); platserna 'tow_yard' (grus, stängsel, bränd pickup, båt utan motor; fallback city_street), 'body_shop' (verkstad med lyft; fallback city_street), 'bus_stop' (hållplatsskylt utan bänk, buss; fallback city_street); outfit 'scrubs' (blå sjukhuskläder) och 'green' samt friends-fältet 'cap' för Ray (fallback: ignoreras); sfx 'crash' och 'siren' (fallback: ingen). dmv_office finns från 17 nov (dacli2.py). OBS: ladda INTE dac20.py:s 'bank'-ändring – manuset använder inte bank/front_door."
+ }
+}
