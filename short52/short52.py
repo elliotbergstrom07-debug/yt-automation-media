@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """DAC Short i formatet "52 minuter". python3 short52.py plan.json ut.mp4 [--ark ark.jpg]
 Bygger 1080x1920/30 fps ur plan.json (se plan_exempel.json): bilder med rörelse, klipp, dokumentkort,
-klockor/topptext, textning och egna ljudeffekter. Kräver ffmpeg, numpy, Pillow och Anton.ttf."""
+klockor/topptext, textning och egna ljudeffekter. Kräver ffmpeg, numpy, Pillow och Anton.ttf.
+Valfritt ljud (28 dec): "whoosh":0 stänger av svischet vid klipp, "whoosh":1 på ett shot slår på det där.
+"miljo":[[från,till,"rum|regn|vind|lysror|folk|puls",styrka]] lägger platsens ljud under rösten (börja på .015, puls .12).
+"tyst":[[från,till]] tystar allt utom rösten. "text"-rad med två extra värden [.., "turkos", 110] = dialog: färg och sidoförskjutning per röst.
+Utan nycklarna låter allt som förut."""
 import json,sys,subprocess,math,os,wave
 import numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageEnhance
@@ -116,8 +120,9 @@ def frame(t):
     for c in P['text']:
         if c[0]<=t<c[1]:
             dt=t-c[0];k=pop(dt)
-            if c[2]:paste_c(im,T(c[2],84,'vit'),W/2,1330,k)
-            if c[3]:paste_c(im,T(c[3],112,'gul'),W/2,1448,k)
+            f1,f2,dx=(c[4],c[4],c[5]) if len(c)>5 else ('vit','gul',0)   # dialog: egen färg och sida per röst
+            for tx,sz,fg,y in((c[2],84,f1,1330),(c[3],112,f2,1448)):
+                if tx:q=T(tx,sz,fg);m=max(0,W/2-30-q.width/2);paste_c(im,q,W/2+max(-m,min(m,dx)),y,k)
     return im
 # ---- ljud
 def ljud():
@@ -142,9 +147,22 @@ def ljud():
     def stig(d=1.2):a=tt(d);return np.sin(2*np.pi*(70*a+70*a*a))*(a/d)**2+lp(rng.standard_normal(len(a)),5)*(a/d)**3
     kind=dict(whoosh=whoosh,small=small,pip=pip,motor=motor,galler=galler,stig=stig,ding=lambda:sum(np.sin(2*np.pi*f*tt(.9))*np.exp(-tt(.9)*5) for f in(1318,1976))*.5,surr=lambda:np.sign(np.sin(2*np.pi*150*tt(.35)))*.4)
     for i,s in enumerate(SH):
-        if i:add(s['t']-.16,whoosh(),.075)
+        if i and s.get('whoosh',P.get('whoosh',1)):add(s['t']-.16,whoosh(),.075)
     for e in P.get('fx',[]):add(e[0],kind[e[1]](),e[2] if len(e)>2 else .16)
     a=np.arange(n)/SR;m+=(np.sin(2*np.pi*55*a)*.5+np.sin(2*np.pi*82.4*a)*.3)*(.6+.4*np.sin(2*np.pi*.5*a))*.022
+    def miljo(k,d):
+        a=tt(d);b=rng.standard_normal(len(a));nz=lambda y:y/(np.sqrt((y**2).mean())+1e-9)
+        if k=='rum':return nz(lp(b,90))
+        if k=='regn':return nz(b-lp(b,5)*.6+np.where(rng.random(len(a))>.9995,9,0)*b)
+        if k=='vind':return nz(lp(b,60))*(.65+.35*np.sin(2*np.pi*.23*a+1))
+        if k=='lysror':return nz(np.sin(2*np.pi*120*a)+.5*np.sin(2*np.pi*240*a)+.25*np.sin(2*np.pi*600*a)+lp(b,40)*3)
+        if k=='folk':return nz((lp(b,12)-lp(b,120))*np.interp(a,np.arange(0,d+.3,.18),rng.uniform(.35,1.2,len(np.arange(0,d+.3,.18)))))
+        if k=='puls':q=a%.95;return np.sin(2*np.pi*52*a)*(np.exp(-((q-.08)/.05)**2)+.7*np.exp(-((q-.32)/.05)**2))
+        raise SystemExit('okänd miljö: '+k)
+    for t0,t1,k,g in P.get('miljo',[]):
+        t1=min(t1,DUR);y=miljo(k,t1-t0);f=min(int(.12*SR),len(y)//2);y[:f]*=np.linspace(0,1,f);y[-f:]*=np.linspace(1,0,f);add(t0,y,g)
+    for t0,t1 in P.get('tyst',[]):
+        m*=np.interp(a,[t0-.04,t0,t1,t1+.02],[1,0,0,1]).astype(np.float32)
     y=np.tanh((v+m)*1.0)
     w=wave.open('/tmp/s52.wav','wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(y,-1,1)*32000).astype(np.int16).tobytes());w.close()
 if __name__=='__main__':
@@ -156,6 +174,8 @@ if __name__=='__main__':
         for i,q in enumerate(g):A.paste(q,(270*(i%c),480*(i//c)))
         A.save(sys.argv[sys.argv.index('--ark')+1],quality=78);sys.exit()
     ljud()
+    if '--ljud' in sys.argv:  # bara ljudet, för att lyssna och mäta
+        subprocess.run(['ffmpeg','-y','-v','error','-i','/tmp/s52.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-ar','48000',OUT],check=True);sys.exit()
     p=subprocess.Popen(['ffmpeg','-y','-v','error','-f','rawvideo','-pix_fmt','rgb24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i','/tmp/s52.wav','-af','loudnorm=I=-16:TP=-1.5:LRA=9','-c:v','libx264','-preset','medium','-crf','18','-maxrate','14M','-bufsize','20M','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-movflags','+faststart','-shortest',OUT],stdin=subprocess.PIPE)
     N=int(DUR*FPS)
     for i in range(N):
