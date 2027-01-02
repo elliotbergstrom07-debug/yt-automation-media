@@ -1,0 +1,578 @@
+{
+ "font": "Anton.ttf",
+ "rost": "vox2.wav",
+ "langd": 27.2,
+ "whoosh": 0,
+ "shots": [
+  {
+   "t": 0,
+   "klipp": "ref.mp4",
+   "in": 0.3,
+   "fart": 1.2,
+   "zoom": 1.12,
+   "mitt": [
+    0.45,
+    0.6
+   ],
+   "blixt": 0
+  },
+  {
+   "t": 1.2,
+   "klipp": "ref.mp4",
+   "in": 2.75,
+   "fart": 0.9
+  },
+  {
+   "t": 2.42,
+   "bild": "kal_ren.png",
+   "zoom": [
+    1.25,
+    1.5
+   ],
+   "fran": [
+    0.5,
+    0.44
+   ],
+   "till": [
+    0.5,
+    0.4
+   ],
+   "whoosh": 1
+  },
+  {
+   "t": 3.82,
+   "bild": "ref.png",
+   "zoom": [
+    1.5,
+    1.7
+   ],
+   "mitt": [
+    0.55,
+    0.25
+   ]
+  },
+  {
+   "t": 4.96,
+   "klipp": "ref.mp4",
+   "in": 0,
+   "fart": 1.0,
+   "zoom": 1.5,
+   "mitt": [
+    0.45,
+    0.66
+   ]
+  },
+  {
+   "t": 6.94,
+   "bild": "ficka.png",
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "fran": [
+    0.5,
+    0.5
+   ],
+   "till": [
+    0.4,
+    0.45
+   ]
+  },
+  {
+   "t": 7.68,
+   "bild": "boss.png",
+   "zoom": [
+    1.9,
+    1.35
+   ],
+   "fran": [
+    0.8,
+    0.72
+   ],
+   "till": [
+    0.62,
+    0.42
+   ],
+   "whoosh": 1
+  },
+  {
+   "t": 9.36,
+   "klipp": "boss.mp4",
+   "in": 1.55,
+   "fart": 1.05,
+   "zoom": 1.15,
+   "mitt": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "t": 11.5,
+   "klipp": "seger.mp4",
+   "in": 0.2,
+   "fart": 1.1
+  },
+  {
+   "t": 12.52,
+   "bild": "ficka.png",
+   "zoom": [
+    1.5,
+    1.9
+   ],
+   "fran": [
+    0.5,
+    0.2
+   ],
+   "till": [
+    0.5,
+    0.18
+   ],
+   "whoosh": 1
+  },
+  {
+   "t": 14.0,
+   "klipp": "seger.mp4",
+   "in": 1.05,
+   "fart": 0.36,
+   "zoom": 1.2,
+   "mitt": [
+    0.5,
+    0.38
+   ]
+  },
+  {
+   "t": 15.45,
+   "klipp": "seger.mp4",
+   "in": 1.75,
+   "fart": 1.15
+  },
+  {
+   "t": 16.36,
+   "bild": "bord.png",
+   "zoom": [
+    1.6,
+    1.7
+   ],
+   "mitt": [
+    0.35,
+    0.6
+   ],
+   "rader": [
+    [
+     "CALIFORNIA",
+     66,
+     "svart"
+    ],
+    [
+     "PENAL CODE 632",
+     92,
+     "svart"
+    ],
+    "-",
+    [
+     "RECORDING A",
+     74,
+     "svart"
+    ],
+    [
+     "PRIVATE TALK",
+     92,
+     "svart"
+    ],
+    [
+     "WITHOUT CONSENT",
+     74,
+     "svart"
+    ],
+    "~",
+    "~"
+   ],
+   "stamplar": [
+    {
+     "t": 0.5,
+     "text": "CRIME",
+     "y": 790,
+     "stl": 140
+    }
+   ]
+  },
+  {
+   "t": 17.42,
+   "bild": "sal.png",
+   "zoom": [
+    1.0,
+    1.15
+   ],
+   "mitt": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "t": 18.38,
+   "bild": "bord.png",
+   "zoom": [
+    2.3,
+    2.6
+   ],
+   "mitt": [
+    0.34,
+    0.59
+   ]
+  },
+  {
+   "t": 19.32,
+   "klipp": "bord.mp4",
+   "in": 0.0,
+   "fart": 1.1
+  },
+  {
+   "t": 21.78,
+   "bild": "bank.png",
+   "zoom": [
+    1.0,
+    1.25
+   ],
+   "fran": [
+    0.5,
+    0.5
+   ],
+   "till": [
+    0.5,
+    0.45
+   ],
+   "whoosh": 1
+  },
+  {
+   "t": 23.54,
+   "bild": "bank.png",
+   "zoom": [
+    2.3,
+    2.6
+   ],
+   "mitt": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "t": 24.52,
+   "bild": "kal_ren.png",
+   "zoom": [
+    1.0,
+    1.18
+   ],
+   "mitt": [
+    0.5,
+    0.5
+   ],
+   "whoosh": 1
+  },
+  {
+   "t": 26.72,
+   "klipp": "ref.mp4",
+   "in": 0.05,
+   "fart": 1.0,
+   "zoom": 1.12,
+   "mitt": [
+    0.45,
+    0.6
+   ]
+  }
+ ],
+ "text": [
+  [
+   0.0,
+   1.0,
+   "THE PROOF",
+   "IN HIS POCKET"
+  ],
+  [
+   1.0,
+   2.44,
+   "COULD",
+   "DESTROY HIM."
+  ],
+  [
+   2.44,
+   2.44,
+   "SIXTY HOURS",
+   "OF OVERTIME."
+  ],
+  [
+   3.86,
+   4.98,
+   "NOT ONE",
+   "PAID."
+  ],
+  [
+   4.98,
+   6.12,
+   "SO HE",
+   "HITS RECORD,"
+  ],
+  [
+   6.12,
+   6.96,
+   "POCKETS",
+   "THE PHONE,"
+  ],
+  [
+   6.96,
+   7.7,
+   "AND",
+   "KNOCKS."
+  ],
+  [
+   7.7,
+   9.4,
+   "HIS BOSS SHUTS",
+   "THE OFFICE DOOR."
+  ],
+  [
+   9.4,
+   10.92,
+   "YEAH, I CUT",
+   "YOUR HOURS.",
+   "turkos",
+   0
+  ],
+  [
+   10.92,
+   11.52,
+   "",
+   "PROVE IT.",
+   "turkos",
+   0
+  ],
+  [
+   11.52,
+   12.54,
+   "HE JUST",
+   "DID!"
+  ],
+  [
+   12.54,
+   13.18,
+   "",
+   "EXCEPT,"
+  ],
+  [
+   13.18,
+   14.02,
+   "BEHIND",
+   "CLOSED DOORS"
+  ],
+  [
+   14.02,
+   14.98,
+   "IN",
+   "CALIFORNIA,"
+  ],
+  [
+   15.49,
+   16.39,
+   "THE SECRET",
+   "RECORDING"
+  ],
+  [
+   16.39,
+   16.84,
+   "IS THE",
+   "CRIME."
+  ],
+  [
+   17.45,
+   18.41,
+   "HIS",
+   "WAGE CASE?"
+  ],
+  [
+   18.41,
+   18.41,
+   "CAN'T USE",
+   "THE TAPE."
+  ],
+  [
+   19.35,
+   20.27,
+   "SHE CAN",
+   "SUE HIM"
+  ],
+  [
+   20.27,
+   20.27,
+   "FOR FIVE",
+   "THOUSAND DOLLARS."
+  ],
+  [
+   21.81,
+   22.57,
+   "AND HE",
+   "COULD GET"
+  ],
+  [
+   22.57,
+   22.57,
+   "A YEAR",
+   "IN JAIL."
+  ],
+  [
+   23.57,
+   24.55,
+   "OR",
+   "STATE PRISON."
+  ],
+  [
+   24.55,
+   25.53,
+   "HIS KITCHEN",
+   "CALENDAR?"
+  ],
+  [
+   25.53,
+   26.75,
+   "THAT WAS",
+   "LEGAL PROOF."
+  ],
+  [
+   26.75,
+   27.2,
+   "",
+   "BUT"
+  ]
+ ],
+ "topp": [
+  {
+   "t": 2.44,
+   "till": 3.82,
+   "text": "60 HOURS",
+   "stl": 230,
+   "farg": "gul",
+   "y": 1330,
+   "rot": -3,
+   "under": "OVERTIME",
+   "ustl": 130
+  },
+  {
+   "t": 18.41,
+   "till": 19.32,
+   "text": "NO TAPE",
+   "stl": 230,
+   "farg": "rod",
+   "y": 1390,
+   "rot": -3
+  },
+  {
+   "t": 20.3,
+   "till": 21.78,
+   "text": "$5,000",
+   "stl": 260,
+   "farg": "rod",
+   "y": 1400,
+   "rot": -3
+  },
+  {
+   "t": 22.6,
+   "till": 23.54,
+   "text": "1 YEAR",
+   "stl": 230,
+   "farg": "rod",
+   "y": 1330,
+   "rot": -3,
+   "under": "IN JAIL",
+   "ustl": 150
+  }
+ ],
+ "fx": [
+  [
+   0,
+   "small",
+   0.25
+  ],
+  [
+   7.12,
+   "small",
+   0.3
+  ],
+  [
+   7.34,
+   "small",
+   0.3
+  ],
+  [
+   8.9,
+   "small",
+   0.35
+  ],
+  [
+   16.86,
+   "small",
+   0.45
+  ],
+  [
+   18.42,
+   "small",
+   0.3
+  ],
+  [
+   20.35,
+   "small",
+   0.4
+  ],
+  [
+   22.62,
+   "galler",
+   0.3
+  ],
+  [
+   25.8,
+   "ding",
+   0.06
+  ]
+ ],
+ "miljo": [
+  [
+   0,
+   7.68,
+   "rum",
+   0.012
+  ],
+  [
+   7.68,
+   11.5,
+   "lysror",
+   0.01
+  ],
+  [
+   11.5,
+   14.98,
+   "rum",
+   0.01
+  ],
+  [
+   14.1,
+   14.98,
+   "puls",
+   0.12
+  ],
+  [
+   17.42,
+   24.5,
+   "rum",
+   0.014
+  ],
+  [
+   24.5,
+   27.2,
+   "vind",
+   0.008
+  ]
+ ],
+ "tyst": [
+  [
+   14.98,
+   15.43
+  ]
+ ]
+}
